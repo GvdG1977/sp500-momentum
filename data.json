@@ -1,2564 +1,2966 @@
 [
   {
+    "symbol": "MRNA",
+    "momentum": 652.0414443166483,
+    "currentPrice": 240.75999450683594,
+    "name": "Moderna"
+  },
+  {
+    "symbol": "SNDK",
+    "momentum": 251.44143571969423,
+    "currentPrice": 92.31999969482422,
+    "name": "Sandisk"
+  },
+  {
+    "symbol": "DELL",
+    "momentum": 162.61227749185852,
+    "currentPrice": 354.25,
+    "name": "Dell Technologies"
+  },
+  {
     "symbol": "MU",
-    "momentum": 164.38764551340606,
-    "currentPrice": 859.8099975585938,
+    "momentum": 159.7712121006707,
+    "currentPrice": 806.3699951171875,
     "name": "Micron Technology"
   },
   {
     "symbol": "MPC",
-    "momentum": 127.05401887088834,
-    "currentPrice": 353.0,
+    "momentum": 124.0181237904177,
+    "currentPrice": 359.80999755859375,
     "name": "Marathon Petroleum"
   },
   {
     "symbol": "VLO",
-    "momentum": 120.09957590174503,
-    "currentPrice": 347.489990234375,
+    "momentum": 116.07673768190514,
+    "currentPrice": 357.3599853515625,
     "name": "Valero Energy"
   },
   {
     "symbol": "AMD",
-    "momentum": 101.1339892604109,
-    "currentPrice": 507.17999267578125,
+    "momentum": 110.39217727334731,
+    "currentPrice": 512.8400268554688,
     "name": "Advanced Micro Devices"
   },
   {
-    "symbol": "CNC",
-    "momentum": 89.11268704854878,
-    "currentPrice": 62.22999954223633,
-    "name": "Centene Corporation"
+    "symbol": "BE",
+    "momentum": 95.0461676293602,
+    "currentPrice": 212.8699951171875,
+    "name": "Bloom Energy"
+  },
+  {
+    "symbol": "PSX",
+    "momentum": 94.63351610604826,
+    "currentPrice": 246.47000122070312,
+    "name": "Phillips 66"
+  },
+  {
+    "symbol": "SN",
+    "momentum": 93.43223391990618,
+    "currentPrice": 253.02000427246094,
+    "name": "SharkNinja"
   },
   {
     "symbol": "APA",
-    "momentum": 87.83515032222617,
-    "currentPrice": 39.13999938964844,
+    "momentum": 90.3251995024974,
+    "currentPrice": 40.279998779296875,
     "name": "APA Corporation"
   },
   {
+    "symbol": "OKTA",
+    "momentum": 86.99701158786722,
+    "currentPrice": 223.8800048828125,
+    "name": "Okta"
+  },
+  {
+    "symbol": "HPE",
+    "momentum": 85.44745094774234,
+    "currentPrice": 48.31999969482422,
+    "name": "Hewlett Packard Enterprise"
+  },
+  {
+    "symbol": "CRWD",
+    "momentum": 80.2692772993871,
+    "currentPrice": 255.13999938964844,
+    "name": "CrowdStrike"
+  },
+  {
+    "symbol": "CNC",
+    "momentum": 78.72884942494564,
+    "currentPrice": 62.349998474121094,
+    "name": "Centene Corporation"
+  },
+  {
+    "symbol": "CRL",
+    "momentum": 71.27777996308652,
+    "currentPrice": 345.6600036621094,
+    "name": "Charles River Laboratories"
+  },
+  {
+    "symbol": "VTRS",
+    "momentum": 70.82435798823072,
+    "currentPrice": 19.739999771118164,
+    "name": "Viatris"
+  },
+  {
+    "symbol": "HUM",
+    "momentum": 69.39071129884638,
+    "currentPrice": 431.75,
+    "name": "Humana"
+  },
+  {
+    "symbol": "MRVL",
+    "momentum": 68.19847518333152,
+    "currentPrice": 175.1999969482422,
+    "name": "Marvell Technology"
+  },
+  {
+    "symbol": "PANW",
+    "momentum": 67.93663748815256,
+    "currentPrice": 487.45001220703125,
+    "name": "Palo Alto Networks"
+  },
+  {
     "symbol": "DVA",
-    "momentum": 67.73138593615231,
-    "currentPrice": 162.8699951171875,
+    "momentum": 66.10244025395818,
+    "currentPrice": 161.33999633789062,
     "name": "DaVita"
   },
   {
     "symbol": "TGT",
-    "momentum": 63.8567868404233,
-    "currentPrice": 163.19000244140625,
+    "momentum": 66.07778599210319,
+    "currentPrice": 166.8300018310547,
     "name": "Target Corporation"
   },
   {
     "symbol": "SWK",
-    "momentum": 62.90127398984659,
-    "currentPrice": 97.66999816894531,
+    "momentum": 62.73161842840699,
+    "currentPrice": 99.47000122070312,
     "name": "Stanley Black & Decker"
   },
   {
-    "symbol": "VTRS",
-    "momentum": 62.62300130716073,
-    "currentPrice": 19.600000381469727,
-    "name": "Viatris"
-  },
-  {
-    "symbol": "CRL",
-    "momentum": 61.47535680061813,
-    "currentPrice": 341.0899963378906,
-    "name": "Charles River Laboratories"
-  },
-  {
-    "symbol": "TXN",
-    "momentum": 61.30838554436069,
-    "currentPrice": 290.8800048828125,
-    "name": "Texas Instruments"
-  },
-  {
-    "symbol": "STX",
-    "momentum": 60.7123051723016,
-    "currentPrice": 630.780029296875,
-    "name": "Seagate Technology"
-  },
-  {
-    "symbol": "HUM",
-    "momentum": 60.03494228509878,
-    "currentPrice": 429.1099853515625,
-    "name": "Humana"
-  },
-  {
-    "symbol": "ILMN",
-    "momentum": 59.37476726282848,
-    "currentPrice": 231.32000732421875,
-    "name": "Illumina"
-  },
-  {
-    "symbol": "MRVL",
-    "momentum": 58.37008424761646,
-    "currentPrice": 176.69000244140625,
-    "name": "Marvell Technology"
-  },
-  {
-    "symbol": "NUE",
-    "momentum": 57.482830912436725,
-    "currentPrice": 253.72999572753906,
-    "name": "Nucor"
-  },
-  {
     "symbol": "RVTY",
-    "momentum": 57.07631143165831,
-    "currentPrice": 157.58999633789062,
+    "momentum": 61.56713921128551,
+    "currentPrice": 158.0500030517578,
     "name": "Revvity"
   },
   {
-    "symbol": "NTAP",
-    "momentum": 55.64251523511994,
-    "currentPrice": 190.74000549316406,
-    "name": "NetApp"
+    "symbol": "TXN",
+    "momentum": 60.7590183307264,
+    "currentPrice": 299.8999938964844,
+    "name": "Texas Instruments"
   },
   {
-    "symbol": "TRGP",
-    "momentum": 55.06197736533329,
-    "currentPrice": 298.9200134277344,
-    "name": "Targa Resources"
+    "symbol": "ILMN",
+    "momentum": 58.13177534733048,
+    "currentPrice": 233.47000122070312,
+    "name": "Illumina"
+  },
+  {
+    "symbol": "STX",
+    "momentum": 56.46756681898005,
+    "currentPrice": 613.5700073242188,
+    "name": "Seagate Technology"
+  },
+  {
+    "symbol": "NUE",
+    "momentum": 55.72532071443502,
+    "currentPrice": 266.6600036621094,
+    "name": "Nucor"
   },
   {
     "symbol": "CF",
-    "momentum": 53.66756035634324,
-    "currentPrice": 107.06999969482422,
+    "momentum": 53.92420271594679,
+    "currentPrice": 108.94999694824219,
     "name": "CF Industries"
   },
   {
-    "symbol": "FTNT",
-    "momentum": 53.617557537593065,
-    "currentPrice": 179.47999572753906,
-    "name": "Fortinet"
+    "symbol": "NTAP",
+    "momentum": 53.52284139839083,
+    "currentPrice": 198.07000732421875,
+    "name": "NetApp"
   },
   {
-    "symbol": "WDC",
-    "momentum": 53.08490220519696,
-    "currentPrice": 380.0299987792969,
-    "name": "Western Digital"
+    "symbol": "INTC",
+    "momentum": 52.85170897817293,
+    "currentPrice": 58.79999923706055,
+    "name": "Intel"
   },
   {
     "symbol": "COP",
-    "momentum": 50.10949533428948,
-    "currentPrice": 127.06999969482422,
+    "momentum": 51.48340232756614,
+    "currentPrice": 129.80999755859375,
     "name": "ConocoPhillips"
   },
   {
+    "symbol": "TRGP",
+    "momentum": 50.6591970325816,
+    "currentPrice": 305.6600036621094,
+    "name": "Targa Resources"
+  },
+  {
+    "symbol": "EOG",
+    "momentum": 48.93679759021201,
+    "currentPrice": 141.44000244140625,
+    "name": "EOG Resources"
+  },
+  {
     "symbol": "HAS",
-    "momentum": 49.0436357915841,
-    "currentPrice": 115.1500015258789,
+    "momentum": 48.34857040980877,
+    "currentPrice": 112.37000274658203,
     "name": "Hasbro"
   },
   {
     "symbol": "MRK",
-    "momentum": 48.94518002548861,
-    "currentPrice": 137.88999938964844,
+    "momentum": 48.14381737059373,
+    "currentPrice": 136.02000427246094,
     "name": "Merck & Co."
   },
   {
-    "symbol": "EBAY",
-    "momentum": 48.79608164085074,
-    "currentPrice": 99.62999725341797,
-    "name": "eBay Inc."
+    "symbol": "FTNT",
+    "momentum": 48.10568233022101,
+    "currentPrice": 189.82000732421875,
+    "name": "Fortinet"
   },
   {
     "symbol": "CVX",
-    "momentum": 48.1995762927846,
-    "currentPrice": 196.74000549316406,
+    "momentum": 47.91675898850799,
+    "currentPrice": 200.57000732421875,
     "name": "Chevron Corporation"
   },
   {
-    "symbol": "LYB",
-    "momentum": 47.890136590412105,
-    "currentPrice": 46.5,
-    "name": "LyondellBasell"
-  },
-  {
     "symbol": "DGX",
-    "momentum": 47.0474492113877,
-    "currentPrice": 271.3299865722656,
+    "momentum": 47.63663288428317,
+    "currentPrice": 271.80999755859375,
     "name": "Quest Diagnostics"
   },
   {
+    "symbol": "BEN",
+    "momentum": 47.49287941757597,
+    "currentPrice": 31.1200008392334,
+    "name": "Franklin Resources"
+  },
+  {
+    "symbol": "Q",
+    "momentum": 47.06647677597857,
+    "currentPrice": 115.69000244140625,
+    "name": "Qnity Electronics"
+  },
+  {
     "symbol": "WST",
-    "momentum": 46.4275175989546,
-    "currentPrice": 374.9100036621094,
+    "momentum": 47.038675243071445,
+    "currentPrice": 376.8299865722656,
     "name": "West Pharmaceutical Services"
   },
   {
     "symbol": "CPAY",
-    "momentum": 45.94965750302291,
-    "currentPrice": 462.510009765625,
+    "momentum": 46.91585399080798,
+    "currentPrice": 471.489990234375,
     "name": "Corpay"
   },
   {
-    "symbol": "EOG",
-    "momentum": 45.69731940565444,
-    "currentPrice": 138.60000610351562,
-    "name": "EOG Resources"
-  },
-  {
     "symbol": "LH",
-    "momentum": 45.2190264712024,
-    "currentPrice": 381.8900146484375,
+    "momentum": 46.52611743010814,
+    "currentPrice": 380.3699951171875,
     "name": "Labcorp"
   },
   {
-    "symbol": "AMGN",
-    "momentum": 44.780900226982865,
-    "currentPrice": 471.95001220703125,
-    "name": "Amgen"
+    "symbol": "WDC",
+    "momentum": 45.824927834101395,
+    "currentPrice": 365.1000061035156,
+    "name": "Western Digital"
+  },
+  {
+    "symbol": "LYB",
+    "momentum": 45.60501523748526,
+    "currentPrice": 46.9900016784668,
+    "name": "LyondellBasell"
+  },
+  {
+    "symbol": "EBAY",
+    "momentum": 45.38156170887635,
+    "currentPrice": 101.08000183105469,
+    "name": "eBay Inc."
+  },
+  {
+    "symbol": "LITE",
+    "momentum": 45.004452380236394,
+    "currentPrice": 691.1900024414062,
+    "name": "Lumentum"
   },
   {
     "symbol": "XOM",
-    "momentum": 44.68510500979719,
-    "currentPrice": 150.1300048828125,
+    "momentum": 44.99737750885825,
+    "currentPrice": 154.30999755859375,
     "name": "ExxonMobil"
   },
   {
-    "symbol": "HST",
-    "momentum": 44.03046886258294,
-    "currentPrice": 24.010000228881836,
-    "name": "Host Hotels & Resorts"
-  },
-  {
-    "symbol": "INTC",
-    "momentum": 44.018747954910026,
-    "currentPrice": 58.59000015258789,
-    "name": "Intel"
-  },
-  {
-    "symbol": "BBY",
-    "momentum": 43.99294675046718,
-    "currentPrice": 93.44000244140625,
-    "name": "Best Buy"
-  },
-  {
-    "symbol": "OXY",
-    "momentum": 43.846460466127255,
-    "currentPrice": 49.2400016784668,
-    "name": "Occidental Petroleum"
-  },
-  {
-    "symbol": "BIIB",
-    "momentum": 43.56423248678832,
-    "currentPrice": 296.5199890136719,
-    "name": "Biogen"
-  },
-  {
-    "symbol": "GRMN",
-    "momentum": 43.367604849255294,
-    "currentPrice": 273.1600036621094,
-    "name": "Garmin"
-  },
-  {
-    "symbol": "GWW",
-    "momentum": 43.196835375728554,
-    "currentPrice": 1401.25,
-    "name": "W. W. Grainger"
-  },
-  {
-    "symbol": "CBOE",
-    "momentum": 43.02850634401378,
-    "currentPrice": 364.2200012207031,
-    "name": "Cboe Global Markets"
-  },
-  {
-    "symbol": "BDX",
-    "momentum": 42.229635941077106,
-    "currentPrice": 207.3000030517578,
-    "name": "Becton Dickinson"
-  },
-  {
-    "symbol": "MO",
-    "momentum": 41.851036244493606,
-    "currentPrice": 75.76000213623047,
-    "name": "Altria"
-  },
-  {
-    "symbol": "BEN",
-    "momentum": 41.43561286613693,
-    "currentPrice": 31.260000228881836,
-    "name": "Franklin Resources"
-  },
-  {
     "symbol": "DE",
-    "momentum": 41.22274033039039,
-    "currentPrice": 613.52001953125,
+    "momentum": 44.35977564528284,
+    "currentPrice": 622.72998046875,
     "name": "Deere & Company"
   },
   {
-    "symbol": "GILD",
-    "momentum": 40.43351220673426,
-    "currentPrice": 154.55999755859375,
-    "name": "Gilead Sciences"
+    "symbol": "OXY",
+    "momentum": 44.29703805337465,
+    "currentPrice": 50.13999938964844,
+    "name": "Occidental Petroleum"
   },
   {
-    "symbol": "CSX",
-    "momentum": 40.1086330436895,
-    "currentPrice": 47.20000076293945,
-    "name": "CSX Corporation"
+    "symbol": "BBY",
+    "momentum": 44.185463080431056,
+    "currentPrice": 95.91999816894531,
+    "name": "Best Buy"
+  },
+  {
+    "symbol": "CBOE",
+    "momentum": 43.91977302558173,
+    "currentPrice": 370.69000244140625,
+    "name": "Cboe Global Markets"
+  },
+  {
+    "symbol": "HST",
+    "momentum": 43.5830959557263,
+    "currentPrice": 24.030000686645508,
+    "name": "Host Hotels & Resorts"
+  },
+  {
+    "symbol": "AMGN",
+    "momentum": 43.51552107363565,
+    "currentPrice": 475.5400085449219,
+    "name": "Amgen"
+  },
+  {
+    "symbol": "GRMN",
+    "momentum": 43.36337664538614,
+    "currentPrice": 274.5400085449219,
+    "name": "Garmin"
+  },
+  {
+    "symbol": "TWLO",
+    "momentum": 42.52857093490384,
+    "currentPrice": 168.91000366210938,
+    "name": "Twilio"
+  },
+  {
+    "symbol": "BIIB",
+    "momentum": 42.076660050160214,
+    "currentPrice": 298.739990234375,
+    "name": "Biogen"
+  },
+  {
+    "symbol": "GWW",
+    "momentum": 41.37943944612761,
+    "currentPrice": 1427.239990234375,
+    "name": "W. W. Grainger"
+  },
+  {
+    "symbol": "BDX",
+    "momentum": 40.47524877705964,
+    "currentPrice": 207.92999267578125,
+    "name": "Becton Dickinson"
+  },
+  {
+    "symbol": "ABNB",
+    "momentum": 40.44205145442385,
+    "currentPrice": 184.3699951171875,
+    "name": "Airbnb"
   },
   {
     "symbol": "MSI",
-    "momentum": 39.475085873926794,
-    "currentPrice": 552.969970703125,
+    "momentum": 40.215027085556144,
+    "currentPrice": 558.3800048828125,
     "name": "Motorola Solutions"
   },
   {
-    "symbol": "TRV",
-    "momentum": 38.74879001847205,
-    "currentPrice": 377.510009765625,
-    "name": "Travelers Companies (The)"
+    "symbol": "P",
+    "momentum": 39.9537159611509,
+    "currentPrice": 133.66000366210938,
+    "name": "Everpure"
+  },
+  {
+    "symbol": "MO",
+    "momentum": 39.94846403798801,
+    "currentPrice": 76.38999938964844,
+    "name": "Altria"
+  },
+  {
+    "symbol": "DOW",
+    "momentum": 39.58485991374688,
+    "currentPrice": 25.6200008392334,
+    "name": "Dow Inc."
   },
   {
     "symbol": "KO",
-    "momentum": 38.7001439998844,
-    "currentPrice": 92.79000091552734,
+    "momentum": 39.20677361256881,
+    "currentPrice": 93.37999725341797,
     "name": "Coca-Cola Company (The)"
   },
   {
-    "symbol": "FDX",
-    "momentum": 38.54139662283307,
-    "currentPrice": 299.6499938964844,
-    "name": "FedEx"
+    "symbol": "VEEV",
+    "momentum": 36.90165426428682,
+    "currentPrice": 270.5299987792969,
+    "name": "Veeva Systems"
   },
   {
-    "symbol": "WSM",
-    "momentum": 38.423664229997286,
-    "currentPrice": 180.3000030517578,
-    "name": "Williams-Sonoma"
+    "symbol": "GILD",
+    "momentum": 36.690284986972735,
+    "currentPrice": 156.55999755859375,
+    "name": "Gilead Sciences"
   },
   {
-    "symbol": "IRM",
-    "momentum": 36.849298202167105,
-    "currentPrice": 111.30999755859375,
-    "name": "Iron Mountain"
+    "symbol": "TRV",
+    "momentum": 36.43963715043051,
+    "currentPrice": 380.2699890136719,
+    "name": "Travelers Companies (The)"
   },
   {
     "symbol": "SJM",
-    "momentum": 36.84638343229383,
-    "currentPrice": 123.80000305175781,
+    "momentum": 36.3558638204848,
+    "currentPrice": 125.51000213623047,
     "name": "J.M. Smucker Company (The)"
   },
   {
-    "symbol": "MAR",
-    "momentum": 36.81075667701885,
-    "currentPrice": 398.2200012207031,
-    "name": "Marriott International"
-  },
-  {
-    "symbol": "EQIX",
-    "momentum": 36.082229006064445,
-    "currentPrice": 1049.550048828125,
-    "name": "Equinix"
-  },
-  {
-    "symbol": "CAH",
-    "momentum": 35.786694880499816,
-    "currentPrice": 264.3500061035156,
-    "name": "Cardinal Health"
-  },
-  {
-    "symbol": "KDP",
-    "momentum": 35.46354682114609,
-    "currentPrice": 32.779998779296875,
-    "name": "Keurig Dr Pepper"
-  },
-  {
-    "symbol": "IFF",
-    "momentum": 34.96798239262615,
-    "currentPrice": 79.2300033569336,
-    "name": "International Flavors & Fragrances"
-  },
-  {
     "symbol": "BAX",
-    "momentum": 34.69243944850762,
-    "currentPrice": 25.5,
+    "momentum": 36.21330313274653,
+    "currentPrice": 25.75,
     "name": "Baxter International"
   },
   {
-    "symbol": "PSA",
-    "momentum": 34.186475968765095,
-    "currentPrice": 323.29998779296875,
-    "name": "Public Storage"
+    "symbol": "IRM",
+    "momentum": 36.05037911969287,
+    "currentPrice": 112.05999755859375,
+    "name": "Iron Mountain"
   },
   {
     "symbol": "JNJ",
-    "momentum": 32.830938370248255,
-    "currentPrice": 252.9199981689453,
+    "momentum": 35.99982906142946,
+    "currentPrice": 254.11000061035156,
     "name": "Johnson & Johnson"
   },
   {
-    "symbol": "STT",
-    "momentum": 32.801111610869974,
-    "currentPrice": 154.72000122070312,
-    "name": "State Street Corporation"
+    "symbol": "CSX",
+    "momentum": 35.80322481986923,
+    "currentPrice": 48.130001068115234,
+    "name": "CSX Corporation"
   },
   {
-    "symbol": "MCK",
-    "momentum": 32.65135670020612,
-    "currentPrice": 1030.8900146484375,
-    "name": "McKesson"
+    "symbol": "EQIX",
+    "momentum": 35.549287023078634,
+    "currentPrice": 1054.31005859375,
+    "name": "Equinix"
   },
   {
-    "symbol": "PM",
-    "momentum": 32.62203900335103,
-    "currentPrice": 178.9199981689453,
-    "name": "Philip Morris International"
+    "symbol": "KDP",
+    "momentum": 35.52162113318346,
+    "currentPrice": 33.31999969482422,
+    "name": "Keurig Dr Pepper"
+  },
+  {
+    "symbol": "CAH",
+    "momentum": 35.15063301476412,
+    "currentPrice": 268.20001220703125,
+    "name": "Cardinal Health"
+  },
+  {
+    "symbol": "MAR",
+    "momentum": 35.07478217347735,
+    "currentPrice": 402.9700012207031,
+    "name": "Marriott International"
+  },
+  {
+    "symbol": "WSM",
+    "momentum": 34.9053584487883,
+    "currentPrice": 182.16000366210938,
+    "name": "Williams-Sonoma"
+  },
+  {
+    "symbol": "KEYS",
+    "momentum": 34.40509865270177,
+    "currentPrice": 332.7799987792969,
+    "name": "Keysight Technologies"
+  },
+  {
+    "symbol": "PSA",
+    "momentum": 34.12768594580955,
+    "currentPrice": 324.04998779296875,
+    "name": "Public Storage"
+  },
+  {
+    "symbol": "FDX",
+    "momentum": 33.979652529235935,
+    "currentPrice": 301.1600036621094,
+    "name": "FedEx"
+  },
+  {
+    "symbol": "DOC",
+    "momentum": 33.743974096126344,
+    "currentPrice": 20.270000457763672,
+    "name": "Healthpeak Properties"
   },
   {
     "symbol": "ADI",
-    "momentum": 32.488981166586335,
-    "currentPrice": 362.8599853515625,
+    "momentum": 33.65816819787668,
+    "currentPrice": 367.1499938964844,
     "name": "Analog Devices"
   },
   {
     "symbol": "SLB",
-    "momentum": 32.32354561660038,
-    "currentPrice": 43.40999984741211,
+    "momentum": 33.24465287351424,
+    "currentPrice": 44.81999969482422,
     "name": "Schlumberger"
   },
   {
     "symbol": "WELL",
-    "momentum": 32.31352075874861,
-    "currentPrice": 254.4499969482422,
+    "momentum": 33.138063902259674,
+    "currentPrice": 253.47000122070312,
     "name": "Welltower"
   },
   {
-    "symbol": "CHD",
-    "momentum": 32.10316814771133,
-    "currentPrice": 109.63999938964844,
-    "name": "Church & Dwight"
-  },
-  {
-    "symbol": "ALL",
-    "momentum": 32.046733986121,
-    "currentPrice": 251.97000122070312,
-    "name": "Allstate"
-  },
-  {
-    "symbol": "URI",
-    "momentum": 31.17569062403663,
-    "currentPrice": 1071.949951171875,
-    "name": "United Rentals"
-  },
-  {
-    "symbol": "BNY",
-    "momentum": 31.149285947804756,
-    "currentPrice": 139.32000732421875,
-    "name": "BNY Mellon"
-  },
-  {
-    "symbol": "WAB",
-    "momentum": 30.826234173774797,
-    "currentPrice": 282.9200134277344,
-    "name": "Wabtec"
+    "symbol": "ABBV",
+    "momentum": 32.27603731968823,
+    "currentPrice": 285.1700134277344,
+    "name": "AbbVie"
   },
   {
     "symbol": "KIM",
-    "momentum": 30.723156563783622,
-    "currentPrice": 24.520000457763672,
+    "momentum": 32.05041179881186,
+    "currentPrice": 24.690000534057617,
     "name": "Kimco Realty"
   },
   {
-    "symbol": "LYV",
-    "momentum": 30.50834794608444,
-    "currentPrice": 188.1199951171875,
-    "name": "Live Nation Entertainment"
+    "symbol": "STT",
+    "momentum": 31.896189920769096,
+    "currentPrice": 154.67999267578125,
+    "name": "State Street Corporation"
+  },
+  {
+    "symbol": "WAB",
+    "momentum": 31.661206669434783,
+    "currentPrice": 282.6199951171875,
+    "name": "Wabtec"
+  },
+  {
+    "symbol": "XYZ",
+    "momentum": 30.84341184925634,
+    "currentPrice": 73.8499984741211,
+    "name": "Block"
+  },
+  {
+    "symbol": "URI",
+    "momentum": 30.715889731164953,
+    "currentPrice": 1103.699951171875,
+    "name": "United Rentals"
+  },
+  {
+    "symbol": "PM",
+    "momentum": 30.629744839006246,
+    "currentPrice": 180.94000244140625,
+    "name": "Philip Morris International"
   },
   {
     "symbol": "MAS",
-    "momentum": 30.491417332451693,
-    "currentPrice": 77.0999984741211,
+    "momentum": 30.459301786810173,
+    "currentPrice": 77.47000122070312,
     "name": "Masco"
   },
   {
-    "symbol": "HPQ",
-    "momentum": 30.38894767711425,
-    "currentPrice": 28.979999542236328,
-    "name": "HP Inc."
-  },
-  {
     "symbol": "APD",
-    "momentum": 30.34638735687208,
-    "currentPrice": 288.8299865722656,
+    "momentum": 30.415769750621706,
+    "currentPrice": 289.32000732421875,
     "name": "Air Products"
   },
   {
-    "symbol": "AIZ",
-    "momentum": 30.290024686961658,
-    "currentPrice": 296.30999755859375,
-    "name": "Assurant"
-  },
-  {
-    "symbol": "DOC",
-    "momentum": 30.229831151740456,
-    "currentPrice": 19.920000076293945,
-    "name": "Healthpeak Properties"
-  },
-  {
-    "symbol": "CL",
-    "momentum": 30.01120455611746,
-    "currentPrice": 94.25,
-    "name": "Colgate-Palmolive"
-  },
-  {
-    "symbol": "LLY",
-    "momentum": 29.75203029553015,
-    "currentPrice": 1325.0,
-    "name": "Lilly (Eli)"
-  },
-  {
-    "symbol": "ROST",
-    "momentum": 29.620728908652815,
-    "currentPrice": 198.2100067138672,
-    "name": "Ross Stores"
-  },
-  {
-    "symbol": "PFG",
-    "momentum": 29.410602602010748,
-    "currentPrice": 94.63999938964844,
-    "name": "Principal Financial Group"
-  },
-  {
-    "symbol": "UNP",
-    "momentum": 29.024935121150342,
-    "currentPrice": 278.7799987792969,
-    "name": "Union Pacific Corporation"
-  },
-  {
-    "symbol": "VRSN",
-    "momentum": 28.882515569717548,
-    "currentPrice": 323.92999267578125,
-    "name": "Verisign"
-  },
-  {
-    "symbol": "BALL",
-    "momentum": 28.829280083726257,
-    "currentPrice": 61.97999954223633,
-    "name": "Ball Corporation"
-  },
-  {
-    "symbol": "SWKS",
-    "momentum": 28.547460004772667,
-    "currentPrice": 78.69000244140625,
-    "name": "Skyworks Solutions"
-  },
-  {
-    "symbol": "STLD",
-    "momentum": 28.46911599885263,
-    "currentPrice": 204.80999755859375,
-    "name": "Steel Dynamics"
-  },
-  {
-    "symbol": "DXCM",
-    "momentum": 28.144430877990352,
-    "currentPrice": 79.5,
-    "name": "Dexcom"
-  },
-  {
-    "symbol": "EG",
-    "momentum": 27.87603131644808,
-    "currentPrice": 386.6600036621094,
-    "name": "Everest Group"
-  },
-  {
-    "symbol": "FAST",
-    "momentum": 27.63848040140618,
-    "currentPrice": 51.84000015258789,
-    "name": "Fastenal"
-  },
-  {
-    "symbol": "ZBRA",
-    "momentum": 27.276327056022293,
-    "currentPrice": 323.17999267578125,
-    "name": "Zebra Technologies"
-  },
-  {
-    "symbol": "ELV",
-    "momentum": 27.200008881385042,
-    "currentPrice": 366.95001220703125,
-    "name": "Elevance Health"
-  },
-  {
-    "symbol": "IEX",
-    "momentum": 27.131597979637593,
-    "currentPrice": 227.02999877929688,
-    "name": "IDEX Corporation"
-  },
-  {
-    "symbol": "AAPL",
-    "momentum": 26.788953749236626,
-    "currentPrice": 328.7300109863281,
-    "name": "Apple Inc."
-  },
-  {
-    "symbol": "MNST",
-    "momentum": 26.769155609217677,
-    "currentPrice": 43.810001373291016,
-    "name": "Monster Beverage"
-  },
-  {
-    "symbol": "CSCO",
-    "momentum": 26.695372758430562,
-    "currentPrice": 125.22000122070312,
-    "name": "Cisco"
-  },
-  {
-    "symbol": "EXR",
-    "momentum": 26.566302237878897,
-    "currentPrice": 155.22999572753906,
-    "name": "Extra Space Storage"
-  },
-  {
-    "symbol": "SPG",
-    "momentum": 26.527945705864475,
-    "currentPrice": 221.94000244140625,
-    "name": "Simon Property Group"
-  },
-  {
-    "symbol": "A",
-    "momentum": 26.420095741169813,
-    "currentPrice": 185.19000244140625,
-    "name": "Agilent Technologies"
+    "symbol": "ANET",
+    "momentum": 30.262362272898656,
+    "currentPrice": 226.1999969482422,
+    "name": "Arista Networks"
   },
   {
     "symbol": "AMAT",
-    "momentum": 26.38571114759678,
-    "currentPrice": 326.57000732421875,
+    "momentum": 30.223375837905365,
+    "currentPrice": 328.260009765625,
     "name": "Applied Materials"
   },
   {
-    "symbol": "CASY",
-    "momentum": 26.353117126878782,
-    "currentPrice": 752.969970703125,
-    "name": "Casey's"
+    "symbol": "NDSN",
+    "momentum": 30.056287144919953,
+    "currentPrice": 324.57000732421875,
+    "name": "Nordson Corporation"
   },
   {
-    "symbol": "MDLZ",
-    "momentum": 26.315708252158615,
-    "currentPrice": 62.619998931884766,
-    "name": "Mondelez International"
+    "symbol": "AIZ",
+    "momentum": 29.805353034234678,
+    "currentPrice": 299.9200134277344,
+    "name": "Assurant"
   },
   {
-    "symbol": "OKE",
-    "momentum": 26.282588255979345,
-    "currentPrice": 88.55000305175781,
-    "name": "Oneok"
+    "symbol": "BNY",
+    "momentum": 29.777642174437986,
+    "currentPrice": 140.61000061035156,
+    "name": "BNY Mellon"
   },
   {
-    "symbol": "FDS",
-    "momentum": 26.26380866955977,
-    "currentPrice": 295.30999755859375,
-    "name": "FactSet"
+    "symbol": "MCK",
+    "momentum": 29.71965060250414,
+    "currentPrice": 1058.969970703125,
+    "name": "McKesson"
   },
   {
-    "symbol": "EXPD",
-    "momentum": 25.957599160353517,
-    "currentPrice": 199.3699951171875,
-    "name": "Expeditors International"
+    "symbol": "SWKS",
+    "momentum": 29.71653007335623,
+    "currentPrice": 81.0199966430664,
+    "name": "Skyworks Solutions"
   },
   {
-    "symbol": "GNRC",
-    "momentum": 25.797499759684385,
-    "currentPrice": 227.57000732421875,
-    "name": "Generac"
+    "symbol": "CHD",
+    "momentum": 29.71474028684727,
+    "currentPrice": 110.41000366210938,
+    "name": "Church & Dwight"
   },
   {
-    "symbol": "NTRS",
-    "momentum": 25.76302272495527,
-    "currentPrice": 154.2100067138672,
-    "name": "Northern Trust"
+    "symbol": "IEX",
+    "momentum": 29.434645497739854,
+    "currentPrice": 231.0399932861328,
+    "name": "IDEX Corporation"
   },
   {
-    "symbol": "LIN",
-    "momentum": 25.626465663495278,
-    "currentPrice": 492.239990234375,
-    "name": "Linde plc"
+    "symbol": "STLD",
+    "momentum": 29.270193769356716,
+    "currentPrice": 214.00999450683594,
+    "name": "Steel Dynamics"
   },
   {
-    "symbol": "PFE",
-    "momentum": 25.488216675845127,
-    "currentPrice": 26.010000228881836,
-    "name": "Pfizer"
+    "symbol": "A",
+    "momentum": 28.29454668103628,
+    "currentPrice": 184.5800018310547,
+    "name": "Agilent Technologies"
   },
   {
-    "symbol": "MET",
-    "momentum": 25.399336308967463,
-    "currentPrice": 88.86000061035156,
-    "name": "MetLife"
+    "symbol": "ZBRA",
+    "momentum": 27.963440025408477,
+    "currentPrice": 328.79998779296875,
+    "name": "Zebra Technologies"
   },
   {
-    "symbol": "COST",
-    "momentum": 24.98687869971539,
-    "currentPrice": 1019.7000122070312,
-    "name": "Costco"
-  },
-  {
-    "symbol": "EMR",
-    "momentum": 24.96232179861206,
-    "currentPrice": 159.3000030517578,
-    "name": "Emerson Electric"
-  },
-  {
-    "symbol": "LMT",
-    "momentum": 24.770085240874508,
-    "currentPrice": 582.6500244140625,
-    "name": "Lockheed Martin"
-  },
-  {
-    "symbol": "ED",
-    "momentum": 24.443948557379546,
-    "currentPrice": 113.86000061035156,
-    "name": "Consolidated Edison"
-  },
-  {
-    "symbol": "PKG",
-    "momentum": 24.269789025689786,
-    "currentPrice": 230.8800048828125,
-    "name": "Packaging Corporation of America"
-  },
-  {
-    "symbol": "BMY",
-    "momentum": 23.643482959335568,
-    "currentPrice": 53.93000030517578,
-    "name": "Bristol Myers Squibb"
-  },
-  {
-    "symbol": "ADM",
-    "momentum": 23.36686182865183,
-    "currentPrice": 61.720001220703125,
-    "name": "Archer Daniels Midland"
-  },
-  {
-    "symbol": "DAL",
-    "momentum": 22.98346111150133,
-    "currentPrice": 80.11000061035156,
-    "name": "Delta Air Lines"
-  },
-  {
-    "symbol": "UNH",
-    "momentum": 22.979159030514065,
-    "currentPrice": 349.1600036621094,
-    "name": "UnitedHealth Group"
-  },
-  {
-    "symbol": "V",
-    "momentum": 22.8656955764028,
-    "currentPrice": 423.6400146484375,
-    "name": "Visa Inc."
+    "symbol": "BALL",
+    "momentum": 27.94767793545742,
+    "currentPrice": 62.34000015258789,
+    "name": "Ball Corporation"
   },
   {
     "symbol": "MPWR",
-    "momentum": 22.544042172811533,
-    "currentPrice": 1539.969970703125,
+    "momentum": 27.885533467048973,
+    "currentPrice": 1537.6700439453125,
     "name": "Monolithic Power Systems"
   },
   {
-    "symbol": "DRI",
-    "momentum": 22.32152958017744,
-    "currentPrice": 231.50999450683594,
-    "name": "Darden Restaurants"
+    "symbol": "FAST",
+    "momentum": 27.825445295243323,
+    "currentPrice": 52.15999984741211,
+    "name": "Fastenal"
   },
   {
-    "symbol": "DVN",
-    "momentum": 22.31716593279856,
-    "currentPrice": 39.880001068115234,
-    "name": "Devon Energy"
+    "symbol": "PFG",
+    "momentum": 27.77752187401397,
+    "currentPrice": 95.7699966430664,
+    "name": "Principal Financial Group"
   },
   {
-    "symbol": "EVRG",
-    "momentum": 22.291759887167718,
-    "currentPrice": 81.97000122070312,
-    "name": "Evergy"
+    "symbol": "VRSN",
+    "momentum": 27.670496658214937,
+    "currentPrice": 330.6700134277344,
+    "name": "Verisign"
   },
   {
-    "symbol": "PPG",
-    "momentum": 22.012300415645328,
-    "currentPrice": 113.98999786376953,
-    "name": "PPG Industries"
+    "symbol": "SPG",
+    "momentum": 27.668935602573598,
+    "currentPrice": 221.64999389648438,
+    "name": "Simon Property Group"
   },
   {
-    "symbol": "FCX",
-    "momentum": 21.951564023828308,
-    "currentPrice": 50.4900016784668,
-    "name": "Freeport-McMoRan"
+    "symbol": "IFF",
+    "momentum": 27.630867429344576,
+    "currentPrice": 79.30000305175781,
+    "name": "International Flavors & Fragrances"
   },
   {
-    "symbol": "ETR",
-    "momentum": 21.784712993599477,
-    "currentPrice": 103.61000061035156,
-    "name": "Entergy"
+    "symbol": "DDOG",
+    "momentum": 27.53044665896209,
+    "currentPrice": 203.1199951171875,
+    "name": "Datadog"
   },
   {
-    "symbol": "VZ",
-    "momentum": 21.725157108973388,
-    "currentPrice": 48.470001220703125,
-    "name": "Verizon"
+    "symbol": "ROST",
+    "momentum": 27.451125765431843,
+    "currentPrice": 199.2899932861328,
+    "name": "Ross Stores"
   },
   {
-    "symbol": "PNW",
-    "momentum": 21.60191500682878,
-    "currentPrice": 98.76000213623047,
-    "name": "Pinnacle West Capital"
+    "symbol": "GNRC",
+    "momentum": 27.23477448753357,
+    "currentPrice": 232.64999389648438,
+    "name": "Generac"
   },
   {
-    "symbol": "NEM",
-    "momentum": 21.28311255647811,
-    "currentPrice": 104.70999908447266,
-    "name": "Newmont"
+    "symbol": "HPQ",
+    "momentum": 27.078173689202007,
+    "currentPrice": 29.850000381469727,
+    "name": "HP Inc."
   },
   {
-    "symbol": "INCY",
-    "momentum": 21.272228031012457,
-    "currentPrice": 118.36000061035156,
-    "name": "Incyte"
+    "symbol": "LLY",
+    "momentum": 26.982509380536168,
+    "currentPrice": 1315.0,
+    "name": "Lilly (Eli)"
   },
   {
-    "symbol": "VRTX",
-    "momentum": 21.261566024190866,
-    "currentPrice": 528.3499755859375,
-    "name": "Vertex Pharmaceuticals"
-  },
-  {
-    "symbol": "REGN",
-    "momentum": 21.06069027606373,
-    "currentPrice": 1023.719970703125,
-    "name": "Regeneron Pharmaceuticals"
+    "symbol": "HLT",
+    "momentum": 26.93450606303684,
+    "currentPrice": 350.5899963378906,
+    "name": "Hilton Worldwide"
   },
   {
     "symbol": "PWR",
-    "momentum": 20.922298609002816,
-    "currentPrice": 652.510009765625,
+    "momentum": 26.874475657629127,
+    "currentPrice": 658.010009765625,
     "name": "Quanta Services"
   },
   {
-    "symbol": "SBUX",
-    "momentum": 20.877030003864988,
-    "currentPrice": 102.77999877929688,
-    "name": "Starbucks"
+    "symbol": "ELV",
+    "momentum": 26.759732220546574,
+    "currentPrice": 370.7900085449219,
+    "name": "Elevance Health"
+  },
+  {
+    "symbol": "EXR",
+    "momentum": 26.62447948003165,
+    "currentPrice": 155.88999938964844,
+    "name": "Extra Space Storage"
+  },
+  {
+    "symbol": "EG",
+    "momentum": 26.29098954811621,
+    "currentPrice": 389.6099853515625,
+    "name": "Everest Group"
+  },
+  {
+    "symbol": "CL",
+    "momentum": 26.182490517354402,
+    "currentPrice": 95.19999694824219,
+    "name": "Colgate-Palmolive"
+  },
+  {
+    "symbol": "ALL",
+    "momentum": 26.10729105562648,
+    "currentPrice": 256.239990234375,
+    "name": "Allstate"
+  },
+  {
+    "symbol": "UNP",
+    "momentum": 25.753469274503587,
+    "currentPrice": 281.9200134277344,
+    "name": "Union Pacific Corporation"
+  },
+  {
+    "symbol": "NTRS",
+    "momentum": 25.74112741389981,
+    "currentPrice": 155.25999450683594,
+    "name": "Northern Trust"
+  },
+  {
+    "symbol": "PKG",
+    "momentum": 25.463378394126558,
+    "currentPrice": 228.61000061035156,
+    "name": "Packaging Corporation of America"
+  },
+  {
+    "symbol": "MDLZ",
+    "momentum": 25.444582065604703,
+    "currentPrice": 63.11000061035156,
+    "name": "Mondelez International"
+  },
+  {
+    "symbol": "AAPL",
+    "momentum": 25.44373705727285,
+    "currentPrice": 337.760009765625,
+    "name": "Apple Inc."
+  },
+  {
+    "symbol": "OKE",
+    "momentum": 24.765397755613204,
+    "currentPrice": 89.73999786376953,
+    "name": "Oneok"
+  },
+  {
+    "symbol": "PFE",
+    "momentum": 24.486818255409894,
+    "currentPrice": 25.790000915527344,
+    "name": "Pfizer"
+  },
+  {
+    "symbol": "LYV",
+    "momentum": 24.20268775284872,
+    "currentPrice": 190.57000732421875,
+    "name": "Live Nation Entertainment"
+  },
+  {
+    "symbol": "DAL",
+    "momentum": 24.025578866725553,
+    "currentPrice": 81.6500015258789,
+    "name": "Delta Air Lines"
+  },
+  {
+    "symbol": "ED",
+    "momentum": 23.883893772898183,
+    "currentPrice": 114.95999908447266,
+    "name": "Consolidated Edison"
+  },
+  {
+    "symbol": "COST",
+    "momentum": 23.860370240014422,
+    "currentPrice": 1041.02001953125,
+    "name": "Costco"
+  },
+  {
+    "symbol": "EVRG",
+    "momentum": 23.85941639653632,
+    "currentPrice": 81.5199966430664,
+    "name": "Evergy"
+  },
+  {
+    "symbol": "PNW",
+    "momentum": 23.806355139441532,
+    "currentPrice": 98.58999633789062,
+    "name": "Pinnacle West Capital"
+  },
+  {
+    "symbol": "MET",
+    "momentum": 23.750813287611166,
+    "currentPrice": 89.31999969482422,
+    "name": "MetLife"
+  },
+  {
+    "symbol": "CASY",
+    "momentum": 23.53621465134606,
+    "currentPrice": 775.7000122070312,
+    "name": "Casey's"
+  },
+  {
+    "symbol": "EMR",
+    "momentum": 23.467798211379236,
+    "currentPrice": 162.52000427246094,
+    "name": "Emerson Electric"
+  },
+  {
+    "symbol": "LIN",
+    "momentum": 23.466149801202203,
+    "currentPrice": 494.1499938964844,
+    "name": "Linde plc"
+  },
+  {
+    "symbol": "IQV",
+    "momentum": 23.17276884549275,
+    "currentPrice": 268.9100036621094,
+    "name": "IQVIA"
+  },
+  {
+    "symbol": "ETR",
+    "momentum": 23.00787739180864,
+    "currentPrice": 103.16000366210938,
+    "name": "Entergy"
+  },
+  {
+    "symbol": "DRI",
+    "momentum": 22.999997595401016,
+    "currentPrice": 245.3699951171875,
+    "name": "Darden Restaurants"
+  },
+  {
+    "symbol": "FANG",
+    "momentum": 22.87638535580288,
+    "currentPrice": 169.85000610351562,
+    "name": "Diamondback Energy"
   },
   {
     "symbol": "MTD",
-    "momentum": 20.8475409126008,
-    "currentPrice": 1660.550048828125,
+    "momentum": 22.790569223948207,
+    "currentPrice": 1666.550048828125,
     "name": "Mettler Toledo"
   },
   {
-    "symbol": "DD",
-    "momentum": 20.73703981666453,
-    "currentPrice": 152.11000061035156,
-    "name": "DuPont"
+    "symbol": "UNH",
+    "momentum": 22.76058129463699,
+    "currentPrice": 347.2799987792969,
+    "name": "UnitedHealth Group"
   },
   {
     "symbol": "TMO",
-    "momentum": 20.70064582145828,
-    "currentPrice": 712.0499877929688,
+    "momentum": 22.691227220537503,
+    "currentPrice": 712.3900146484375,
     "name": "Thermo Fisher Scientific"
   },
   {
+    "symbol": "ADM",
+    "momentum": 22.617733410835537,
+    "currentPrice": 61.5099983215332,
+    "name": "Archer Daniels Midland"
+  },
+  {
+    "symbol": "VZ",
+    "momentum": 22.377001619349556,
+    "currentPrice": 50.11000061035156,
+    "name": "Verizon"
+  },
+  {
+    "symbol": "FCX",
+    "momentum": 22.021031528648972,
+    "currentPrice": 50.88999938964844,
+    "name": "Freeport-McMoRan"
+  },
+  {
+    "symbol": "CSCO",
+    "momentum": 21.89170193363287,
+    "currentPrice": 130.97000122070312,
+    "name": "Cisco"
+  },
+  {
+    "symbol": "LMT",
+    "momentum": 21.770339107348562,
+    "currentPrice": 601.1599731445312,
+    "name": "Lockheed Martin"
+  },
+  {
+    "symbol": "V",
+    "momentum": 21.7431620233531,
+    "currentPrice": 428.2099914550781,
+    "name": "Visa Inc."
+  },
+  {
+    "symbol": "GPN",
+    "momentum": 21.672531026923878,
+    "currentPrice": 87.83000183105469,
+    "name": "Global Payments"
+  },
+  {
+    "symbol": "SBUX",
+    "momentum": 21.504142153792586,
+    "currentPrice": 104.87999725341797,
+    "name": "Starbucks"
+  },
+  {
+    "symbol": "GLW",
+    "momentum": 21.43360332137175,
+    "currentPrice": 111.62000274658203,
+    "name": "Corning Inc."
+  },
+  {
+    "symbol": "PPG",
+    "momentum": 21.402719486404166,
+    "currentPrice": 115.91999816894531,
+    "name": "PPG Industries"
+  },
+  {
+    "symbol": "EXPD",
+    "momentum": 21.38506848024774,
+    "currentPrice": 199.4499969482422,
+    "name": "Expeditors International"
+  },
+  {
+    "symbol": "TDY",
+    "momentum": 21.29173226819901,
+    "currentPrice": 665.989990234375,
+    "name": "Teledyne Technologies"
+  },
+  {
+    "symbol": "WAT",
+    "momentum": 21.0485960323677,
+    "currentPrice": 483.2900085449219,
+    "name": "Waters Corporation"
+  },
+  {
+    "symbol": "FFIV",
+    "momentum": 20.991783857007967,
+    "currentPrice": 453.8999938964844,
+    "name": "F5"
+  },
+  {
+    "symbol": "ADP",
+    "momentum": 20.24083512225516,
+    "currentPrice": 311.0199890136719,
+    "name": "Automatic Data Processing"
+  },
+  {
+    "symbol": "DXCM",
+    "momentum": 20.208910985312205,
+    "currentPrice": 79.1500015258789,
+    "name": "Dexcom"
+  },
+  {
+    "symbol": "NEM",
+    "momentum": 20.140572805985922,
+    "currentPrice": 106.12000274658203,
+    "name": "Newmont"
+  },
+  {
+    "symbol": "DVN",
+    "momentum": 20.002811591452588,
+    "currentPrice": 40.93000030517578,
+    "name": "Devon Energy"
+  },
+  {
+    "symbol": "VRTX",
+    "momentum": 19.923281941340694,
+    "currentPrice": 524.9600219726562,
+    "name": "Vertex Pharmaceuticals"
+  },
+  {
+    "symbol": "MNST",
+    "momentum": 19.905585995209268,
+    "currentPrice": 44.29999923706055,
+    "name": "Monster Beverage"
+  },
+  {
+    "symbol": "DD",
+    "momentum": 19.842858908465264,
+    "currentPrice": 154.1699981689453,
+    "name": "DuPont"
+  },
+  {
+    "symbol": "BMY",
+    "momentum": 19.773056858355236,
+    "currentPrice": 54.97999954223633,
+    "name": "Bristol Myers Squibb"
+  },
+  {
+    "symbol": "ZBH",
+    "momentum": 19.73597319761997,
+    "currentPrice": 103.69999694824219,
+    "name": "Zimmer Biomet"
+  },
+  {
+    "symbol": "CTAS",
+    "momentum": 19.452978462069336,
+    "currentPrice": 224.49000549316406,
+    "name": "Cintas"
+  },
+  {
+    "symbol": "FTV",
+    "momentum": 19.442149625308755,
+    "currentPrice": 64.45999908447266,
+    "name": "Fortive"
+  },
+  {
+    "symbol": "EW",
+    "momentum": 19.23884546228286,
+    "currentPrice": 105.9000015258789,
+    "name": "Edwards Lifesciences"
+  },
+  {
+    "symbol": "SW",
+    "momentum": 19.124325085518507,
+    "currentPrice": 38.150001525878906,
+    "name": "Smurfit Westrock"
+  },
+  {
+    "symbol": "D",
+    "momentum": 19.01855109838091,
+    "currentPrice": 65.37999725341797,
+    "name": "Dominion Energy"
+  },
+  {
     "symbol": "CB",
-    "momentum": 20.600560434618874,
-    "currentPrice": 352.82000732421875,
+    "momentum": 18.592783557942987,
+    "currentPrice": 354.55999755859375,
     "name": "Chubb Limited"
   },
   {
     "symbol": "DLR",
-    "momentum": 20.493287487959012,
-    "currentPrice": 172.13999938964844,
+    "momentum": 18.51862041435605,
+    "currentPrice": 172.85000610351562,
     "name": "Digital Realty"
   },
   {
-    "symbol": "WAT",
-    "momentum": 20.400730650723233,
-    "currentPrice": 484.4200134277344,
-    "name": "Waters Corporation"
+    "symbol": "IBKR",
+    "momentum": 18.34281531313739,
+    "currentPrice": 81.37000274658203,
+    "name": "Interactive Brokers"
   },
   {
-    "symbol": "ADP",
-    "momentum": 20.329597862822123,
-    "currentPrice": 306.510009765625,
-    "name": "Automatic Data Processing"
+    "symbol": "REGN",
+    "momentum": 18.21566676532757,
+    "currentPrice": 1029.9000244140625,
+    "name": "Regeneron Pharmaceuticals"
   },
   {
-    "symbol": "FFIV",
-    "momentum": 20.311839704441994,
-    "currentPrice": 441.8500061035156,
-    "name": "F5"
+    "symbol": "GEV",
+    "momentum": 17.882683892032144,
+    "currentPrice": 817.6599731445312,
+    "name": "GE Vernova"
   },
   {
-    "symbol": "CTAS",
-    "momentum": 20.14265267857027,
-    "currentPrice": 225.38999938964844,
-    "name": "Cintas"
+    "symbol": "PG",
+    "momentum": 17.818625045365422,
+    "currentPrice": 174.27999877929688,
+    "name": "Procter & Gamble"
   },
   {
-    "symbol": "GLW",
-    "momentum": 19.67919809256746,
-    "currentPrice": 111.98999786376953,
-    "name": "Corning Inc."
-  },
-  {
-    "symbol": "D",
-    "momentum": 19.475972975978625,
-    "currentPrice": 64.58000183105469,
-    "name": "Dominion Energy"
-  },
-  {
-    "symbol": "ZBH",
-    "momentum": 19.4625625694446,
-    "currentPrice": 104.13999938964844,
-    "name": "Zimmer Biomet"
+    "symbol": "AWK",
+    "momentum": 17.777346711621856,
+    "currentPrice": 153.86000061035156,
+    "name": "American Water Works"
   },
   {
     "symbol": "CME",
-    "momentum": 19.42273582869663,
-    "currentPrice": 306.6600036621094,
+    "momentum": 17.545948974327967,
+    "currentPrice": 312.2799987792969,
     "name": "CME Group"
   },
   {
     "symbol": "KMI",
-    "momentum": 18.936804156138635,
-    "currentPrice": 31.790000915527344,
+    "momentum": 17.362334128243102,
+    "currentPrice": 32.529998779296875,
     "name": "Kinder Morgan"
   },
   {
-    "symbol": "EW",
-    "momentum": 18.89150479545216,
-    "currentPrice": 106.30000305175781,
-    "name": "Edwards Lifesciences"
-  },
-  {
     "symbol": "RSG",
-    "momentum": 18.250628853447758,
-    "currentPrice": 240.8699951171875,
+    "momentum": 17.207901495748942,
+    "currentPrice": 242.75999450683594,
     "name": "Republic Services"
   },
   {
-    "symbol": "PG",
-    "momentum": 18.162570691025138,
-    "currentPrice": 171.89999389648438,
-    "name": "Procter & Gamble"
+    "symbol": "ALLE",
+    "momentum": 17.201630920140452,
+    "currentPrice": 181.35000610351562,
+    "name": "Allegion"
   },
   {
-    "symbol": "MSCI",
-    "momentum": 17.92968879005713,
-    "currentPrice": 630.510009765625,
-    "name": "MSCI"
-  },
-  {
-    "symbol": "HAL",
-    "momentum": 17.846272108179047,
-    "currentPrice": 28.65999984741211,
-    "name": "Halliburton"
-  },
-  {
-    "symbol": "MMM",
-    "momentum": 17.716330525238273,
-    "currentPrice": 181.64999389648438,
-    "name": "3M"
-  },
-  {
-    "symbol": "TDY",
-    "momentum": 17.2977006553784,
-    "currentPrice": 658.510009765625,
-    "name": "Teledyne Technologies"
-  },
-  {
-    "symbol": "ECL",
-    "momentum": 17.26086825415319,
-    "currentPrice": 298.79998779296875,
-    "name": "Ecolab"
-  },
-  {
-    "symbol": "AWK",
-    "momentum": 16.9592042318589,
-    "currentPrice": 153.5800018310547,
-    "name": "American Water Works"
-  },
-  {
-    "symbol": "GPN",
-    "momentum": 16.814529563029414,
-    "currentPrice": 85.68000030517578,
-    "name": "Global Payments"
-  },
-  {
-    "symbol": "MA",
-    "momentum": 16.588616128482116,
-    "currentPrice": 645.77001953125,
-    "name": "Mastercard"
-  },
-  {
-    "symbol": "ITW",
-    "momentum": 16.532410326053604,
-    "currentPrice": 271.239990234375,
-    "name": "Illinois Tool Works"
-  },
-  {
-    "symbol": "FRT",
-    "momentum": 16.17296823615748,
-    "currentPrice": 108.91999816894531,
-    "name": "Federal Realty Investment Trust"
+    "symbol": "VLTO",
+    "momentum": 17.05866685460465,
+    "currentPrice": 115.44999694824219,
+    "name": "Veralto"
   },
   {
     "symbol": "AEE",
-    "momentum": 16.117234099808407,
-    "currentPrice": 106.76000213623047,
+    "momentum": 17.00765700320558,
+    "currentPrice": 106.72000122070312,
     "name": "Ameren"
   },
   {
-    "symbol": "AFL",
-    "momentum": 16.069505741102887,
-    "currentPrice": 113.30999755859375,
-    "name": "Aflac"
-  },
-  {
-    "symbol": "REG",
-    "momentum": 15.993068153617147,
-    "currentPrice": 73.01000213623047,
-    "name": "Regency Centers"
-  },
-  {
-    "symbol": "ON",
-    "momentum": 15.955094119616803,
-    "currentPrice": 70.80000305175781,
-    "name": "ON Semiconductor"
-  },
-  {
-    "symbol": "IBKR",
-    "momentum": 15.900613544536018,
-    "currentPrice": 80.2699966430664,
-    "name": "Interactive Brokers"
-  },
-  {
-    "symbol": "FITB",
-    "momentum": 15.886664346440627,
-    "currentPrice": 45.970001220703125,
-    "name": "Fifth Third Bancorp"
-  },
-  {
-    "symbol": "GL",
-    "momentum": 15.866231081349543,
-    "currentPrice": 139.27999877929688,
-    "name": "Globe Life"
-  },
-  {
-    "symbol": "AMT",
-    "momentum": 15.831410755997922,
-    "currentPrice": 196.1300048828125,
-    "name": "American Tower"
-  },
-  {
-    "symbol": "WEC",
-    "momentum": 15.333315438987052,
-    "currentPrice": 114.16000366210938,
-    "name": "WEC Energy Group"
-  },
-  {
-    "symbol": "LNT",
-    "momentum": 15.286774103182315,
-    "currentPrice": 69.48999786376953,
-    "name": "Alliant Energy"
-  },
-  {
-    "symbol": "MRSH",
-    "momentum": 15.228662319637293,
-    "currentPrice": 205.64999389648438,
-    "name": "Marsh McLennan"
-  },
-  {
-    "symbol": "USB",
-    "momentum": 15.181866348594358,
-    "currentPrice": 51.83000183105469,
-    "name": "U.S. Bancorp"
-  },
-  {
-    "symbol": "AJG",
-    "momentum": 15.07581110632005,
-    "currentPrice": 275.29998779296875,
-    "name": "Arthur J. Gallagher & Co."
-  },
-  {
-    "symbol": "RCL",
-    "momentum": 14.807957640369796,
-    "currentPrice": 307.0799865722656,
-    "name": "Royal Caribbean Group"
-  },
-  {
-    "symbol": "AMZN",
-    "momentum": 14.75127789669875,
-    "currentPrice": 259.42999267578125,
-    "name": "Amazon"
-  },
-  {
-    "symbol": "CINF",
-    "momentum": 14.672582781407725,
-    "currentPrice": 175.1199951171875,
-    "name": "Cincinnati Financial"
-  },
-  {
-    "symbol": "ACGL",
-    "momentum": 14.63971300502915,
-    "currentPrice": 99.70999908447266,
-    "name": "Arch Capital Group"
-  },
-  {
-    "symbol": "NSC",
-    "momentum": 14.26169441778482,
-    "currentPrice": 313.8299865722656,
-    "name": "Norfolk Southern"
-  },
-  {
-    "symbol": "VTR",
-    "momentum": 14.170564831029653,
-    "currentPrice": 89.63999938964844,
-    "name": "Ventas"
-  },
-  {
-    "symbol": "NDAQ",
-    "momentum": 13.943913900999858,
-    "currentPrice": 110.44999694824219,
-    "name": "Nasdaq"
-  },
-  {
-    "symbol": "UPS",
-    "momentum": 13.941788613700684,
-    "currentPrice": 109.16000366210938,
-    "name": "United Parcel Service"
-  },
-  {
-    "symbol": "DUK",
-    "momentum": 13.555859413333577,
-    "currentPrice": 125.27999877929688,
-    "name": "Duke Energy"
-  },
-  {
-    "symbol": "KMB",
-    "momentum": 13.014080929546859,
-    "currentPrice": 102.29000091552734,
-    "name": "Kimberly-Clark"
-  },
-  {
     "symbol": "LRCX",
-    "momentum": 12.780584950937653,
-    "currentPrice": 199.64999389648438,
+    "momentum": 16.697539575397105,
+    "currentPrice": 197.17999267578125,
     "name": "Lam Research"
   },
   {
+    "symbol": "INCY",
+    "momentum": 16.515725660976432,
+    "currentPrice": 117.3499984741211,
+    "name": "Incyte"
+  },
+  {
+    "symbol": "HAL",
+    "momentum": 16.448356777060965,
+    "currentPrice": 29.399999618530273,
+    "name": "Halliburton"
+  },
+  {
+    "symbol": "LNT",
+    "momentum": 15.949011417718918,
+    "currentPrice": 69.33000183105469,
+    "name": "Alliant Energy"
+  },
+  {
+    "symbol": "MMM",
+    "momentum": 15.930459978268743,
+    "currentPrice": 185.42999267578125,
+    "name": "3M"
+  },
+  {
+    "symbol": "FRT",
+    "momentum": 15.814896600331446,
+    "currentPrice": 108.8499984741211,
+    "name": "Federal Realty Investment Trust"
+  },
+  {
+    "symbol": "FDS",
+    "momentum": 15.213893689290819,
+    "currentPrice": 303.489990234375,
+    "name": "FactSet"
+  },
+  {
+    "symbol": "ITW",
+    "momentum": 15.188332135405977,
+    "currentPrice": 273.6700134277344,
+    "name": "Illinois Tool Works"
+  },
+  {
+    "symbol": "ECL",
+    "momentum": 14.993223711159226,
+    "currentPrice": 302.0199890136719,
+    "name": "Ecolab"
+  },
+  {
+    "symbol": "VTR",
+    "momentum": 14.964052979383707,
+    "currentPrice": 89.70999908447266,
+    "name": "Ventas"
+  },
+  {
+    "symbol": "MA",
+    "momentum": 14.795761015499595,
+    "currentPrice": 654.7999877929688,
+    "name": "Mastercard"
+  },
+  {
+    "symbol": "ON",
+    "momentum": 14.671259596337173,
+    "currentPrice": 71.80000305175781,
+    "name": "ON Semiconductor"
+  },
+  {
+    "symbol": "FITB",
+    "momentum": 14.588980217003511,
+    "currentPrice": 46.529998779296875,
+    "name": "Fifth Third Bancorp"
+  },
+  {
+    "symbol": "VRT",
+    "momentum": 14.49531507695502,
+    "currentPrice": 191.80999755859375,
+    "name": "Vertiv"
+  },
+  {
+    "symbol": "WEC",
+    "momentum": 14.36866261414099,
+    "currentPrice": 114.62999725341797,
+    "name": "WEC Energy Group"
+  },
+  {
+    "symbol": "AFL",
+    "momentum": 14.168492858539203,
+    "currentPrice": 113.62999725341797,
+    "name": "Aflac"
+  },
+  {
+    "symbol": "MSCI",
+    "momentum": 14.058250942136361,
+    "currentPrice": 635.7899780273438,
+    "name": "MSCI"
+  },
+  {
+    "symbol": "AMZN",
+    "momentum": 14.053213473372795,
+    "currentPrice": 264.3800048828125,
+    "name": "Amazon"
+  },
+  {
+    "symbol": "USB",
+    "momentum": 13.989892473495793,
+    "currentPrice": 52.400001525878906,
+    "name": "U.S. Bancorp"
+  },
+  {
+    "symbol": "AMT",
+    "momentum": 13.955681725345473,
+    "currentPrice": 198.25999450683594,
+    "name": "American Tower"
+  },
+  {
     "symbol": "JCI",
-    "momentum": 12.621295639360367,
-    "currentPrice": 140.50999450683594,
+    "momentum": 13.94735591740209,
+    "currentPrice": 142.38999938964844,
     "name": "Johnson Controls"
   },
   {
-    "symbol": "XEL",
-    "momentum": 12.575657299590242,
-    "currentPrice": 77.55999755859375,
-    "name": "Xcel Energy"
+    "symbol": "RCL",
+    "momentum": 13.6644669340868,
+    "currentPrice": 325.2300109863281,
+    "name": "Royal Caribbean Group"
   },
   {
-    "symbol": "KR",
-    "momentum": 12.481406799344565,
-    "currentPrice": 67.37999725341797,
-    "name": "Kroger"
+    "symbol": "GL",
+    "momentum": 13.479582935915936,
+    "currentPrice": 138.39999389648438,
+    "name": "Globe Life"
+  },
+  {
+    "symbol": "NDAQ",
+    "momentum": 13.474448762788382,
+    "currentPrice": 112.26000213623047,
+    "name": "Nasdaq"
+  },
+  {
+    "symbol": "DUK",
+    "momentum": 13.468938924873006,
+    "currentPrice": 125.4800033569336,
+    "name": "Duke Energy"
+  },
+  {
+    "symbol": "CDW",
+    "momentum": 13.391951182237408,
+    "currentPrice": 186.10000610351562,
+    "name": "CDW Corporation"
+  },
+  {
+    "symbol": "CINF",
+    "momentum": 13.367858956837345,
+    "currentPrice": 176.57000732421875,
+    "name": "Cincinnati Financial"
+  },
+  {
+    "symbol": "MRSH",
+    "momentum": 13.32069082049053,
+    "currentPrice": 207.49000549316406,
+    "name": "Marsh McLennan"
+  },
+  {
+    "symbol": "AMCR",
+    "momentum": 13.100417844071375,
+    "currentPrice": 40.54999923706055,
+    "name": "Amcor"
   },
   {
     "symbol": "AEP",
-    "momentum": 12.199464680791479,
-    "currentPrice": 123.54000091552734,
+    "momentum": 13.053203445285371,
+    "currentPrice": 124.0,
     "name": "American Electric Power"
   },
   {
-    "symbol": "GEN",
-    "momentum": 12.186683293941858,
-    "currentPrice": 30.850000381469727,
-    "name": "Gen Digital"
-  },
-  {
-    "symbol": "JBHT",
-    "momentum": 12.110592028335125,
-    "currentPrice": 219.33999633789062,
-    "name": "J.B. Hunt"
-  },
-  {
-    "symbol": "J",
-    "momentum": 12.105410569181279,
-    "currentPrice": 144.41000366210938,
-    "name": "Jacobs Solutions"
-  },
-  {
-    "symbol": "WRB",
-    "momentum": 11.982579397947653,
-    "currentPrice": 71.68000030517578,
-    "name": "W. R. Berkley Corporation"
-  },
-  {
-    "symbol": "WMB",
-    "momentum": 11.938931125977954,
-    "currentPrice": 70.37000274658203,
-    "name": "Williams Companies"
-  },
-  {
-    "symbol": "WMT",
-    "momentum": 11.933589686985693,
-    "currentPrice": 120.12000274658203,
-    "name": "Walmart"
-  },
-  {
-    "symbol": "WM",
-    "momentum": 11.92480462032358,
-    "currentPrice": 235.1999969482422,
-    "name": "Waste Management"
-  },
-  {
-    "symbol": "CI",
-    "momentum": 11.894383038071217,
-    "currentPrice": 253.75999450683594,
-    "name": "Cigna"
-  },
-  {
-    "symbol": "TER",
-    "momentum": 11.83571129640953,
-    "currentPrice": 255.1999969482422,
-    "name": "Teradyne"
-  },
-  {
-    "symbol": "PHM",
-    "momentum": 11.805729252263033,
-    "currentPrice": 115.13999938964844,
-    "name": "PulteGroup"
-  },
-  {
-    "symbol": "PNC",
-    "momentum": 11.79744080605747,
-    "currentPrice": 196.00999450683594,
-    "name": "PNC Financial Services"
+    "symbol": "XEL",
+    "momentum": 13.038638137682875,
+    "currentPrice": 77.95999908447266,
+    "name": "Xcel Energy"
   },
   {
     "symbol": "BLK",
-    "momentum": 11.728395350852336,
-    "currentPrice": 1093.0400390625,
+    "momentum": 13.022510383571667,
+    "currentPrice": 1106.31005859375,
     "name": "BlackRock"
   },
   {
-    "symbol": "NEE",
-    "momentum": 11.534434282892454,
-    "currentPrice": 81.33000183105469,
-    "name": "NextEra Energy"
-  },
-  {
-    "symbol": "NXPI",
-    "momentum": 11.509964011334885,
-    "currentPrice": 272.760009765625,
-    "name": "NXP Semiconductors"
-  },
-  {
-    "symbol": "MSFT",
-    "momentum": 11.43643585411478,
-    "currentPrice": 439.20001220703125,
-    "name": "Microsoft"
-  },
-  {
-    "symbol": "APH",
-    "momentum": 11.104671745377855,
-    "currentPrice": 77.4000015258789,
-    "name": "Amphenol"
-  },
-  {
-    "symbol": "OMC",
-    "momentum": 11.072751832179929,
-    "currentPrice": 85.69999694824219,
-    "name": "Omnicom Group"
-  },
-  {
-    "symbol": "LUV",
-    "momentum": 11.056013639065897,
-    "currentPrice": 41.119998931884766,
-    "name": "Southwest Airlines"
-  },
-  {
     "symbol": "AME",
-    "momentum": 10.915449790872096,
-    "currentPrice": 236.64999389648438,
+    "momentum": 12.996560530792129,
+    "currentPrice": 240.0,
     "name": "Ametek"
   },
   {
-    "symbol": "GM",
-    "momentum": 10.781305664684876,
-    "currentPrice": 83.37000274658203,
-    "name": "General Motors"
+    "symbol": "WMB",
+    "momentum": 12.409263996391964,
+    "currentPrice": 72.11000061035156,
+    "name": "Williams Companies"
   },
   {
-    "symbol": "HSIC",
-    "momentum": 10.763439725848958,
-    "currentPrice": 84.25,
-    "name": "Henry Schein"
+    "symbol": "REG",
+    "momentum": 12.408819837022282,
+    "currentPrice": 72.72000122070312,
+    "name": "Regency Centers"
   },
   {
-    "symbol": "PTC",
-    "momentum": 10.631047672483744,
-    "currentPrice": 196.69000244140625,
-    "name": "PTC Inc."
+    "symbol": "AJG",
+    "momentum": 12.14667347422842,
+    "currentPrice": 280.489990234375,
+    "name": "Arthur J. Gallagher & Co."
   },
   {
-    "symbol": "PGR",
-    "momentum": 10.446015412459568,
-    "currentPrice": 225.80999755859375,
-    "name": "Progressive Corporation"
+    "symbol": "J",
+    "momentum": 11.97421570942513,
+    "currentPrice": 145.85000610351562,
+    "name": "Jacobs Solutions"
   },
   {
-    "symbol": "PRU",
-    "momentum": 10.13867308286079,
-    "currentPrice": 106.55999755859375,
-    "name": "Prudential Financial"
+    "symbol": "TER",
+    "momentum": 11.93645895540653,
+    "currentPrice": 245.47999572753906,
+    "name": "Teradyne"
   },
   {
-    "symbol": "MTB",
-    "momentum": 10.13203504412362,
-    "currentPrice": 187.9600067138672,
-    "name": "M&T Bank"
+    "symbol": "KMB",
+    "momentum": 11.885040690480404,
+    "currentPrice": 102.83000183105469,
+    "name": "Kimberly-Clark"
   },
   {
-    "symbol": "O",
-    "momentum": 10.073739127278543,
-    "currentPrice": 58.619998931884766,
-    "name": "Realty Income"
-  },
-  {
-    "symbol": "ROP",
-    "momentum": 10.031047542511264,
-    "currentPrice": 445.4200134277344,
-    "name": "Roper Technologies"
-  },
-  {
-    "symbol": "MDT",
-    "momentum": 9.986711874999099,
-    "currentPrice": 93.38999938964844,
-    "name": "Medtronic"
+    "symbol": "NEE",
+    "momentum": 11.701298415360418,
+    "currentPrice": 82.23999786376953,
+    "name": "NextEra Energy"
   },
   {
     "symbol": "VMRK",
-    "momentum": 9.954288821878112,
-    "currentPrice": 66.26000213623047,
+    "momentum": 11.68755574442159,
+    "currentPrice": 65.72000122070312,
     "name": "Vivmark Residential"
   },
   {
-    "symbol": "NI",
-    "momentum": 9.932189315051689,
-    "currentPrice": 42.54999923706055,
-    "name": "NiSource"
-  },
-  {
-    "symbol": "JPM",
-    "momentum": 9.852104544549753,
-    "currentPrice": 300.8999938964844,
-    "name": "JPMorgan Chase"
-  },
-  {
-    "symbol": "ICE",
-    "momentum": 9.822595896153025,
-    "currentPrice": 173.97000122070312,
-    "name": "Intercontinental Exchange"
-  },
-  {
-    "symbol": "SO",
-    "momentum": 9.648338438245622,
-    "currentPrice": 91.69999694824219,
-    "name": "Southern Company"
-  },
-  {
-    "symbol": "CIEN",
-    "momentum": 9.539172419096955,
-    "currentPrice": 297.92999267578125,
-    "name": "Ciena"
-  },
-  {
-    "symbol": "TROW",
-    "momentum": 9.409462975615885,
-    "currentPrice": 93.81999969482422,
-    "name": "T. Rowe Price"
-  },
-  {
-    "symbol": "ULTA",
-    "momentum": 9.392093922685994,
-    "currentPrice": 620.2100219726562,
-    "name": "Ulta Beauty"
-  },
-  {
-    "symbol": "BG",
-    "momentum": 9.388093465202735,
-    "currentPrice": 87.87000274658203,
-    "name": "Bunge Global"
-  },
-  {
-    "symbol": "HCA",
-    "momentum": 9.351936228056164,
-    "currentPrice": 483.70001220703125,
-    "name": "HCA Healthcare"
-  },
-  {
-    "symbol": "PAYX",
-    "momentum": 9.267699202245753,
-    "currentPrice": 107.83999633789062,
-    "name": "Paychex"
-  },
-  {
-    "symbol": "JBL",
-    "momentum": 8.983961246305963,
-    "currentPrice": 308.0,
-    "name": "Jabil"
-  },
-  {
-    "symbol": "YUM",
-    "momentum": 8.931716678869014,
-    "currentPrice": 163.92999267578125,
-    "name": "Yum! Brands"
-  },
-  {
-    "symbol": "RTX",
-    "momentum": 8.789870402277716,
-    "currentPrice": 196.58999633789062,
-    "name": "RTX Corporation"
-  },
-  {
-    "symbol": "STZ",
-    "momentum": 8.765200220426157,
-    "currentPrice": 135.74000549316406,
-    "name": "Constellation Brands"
-  },
-  {
-    "symbol": "CCI",
-    "momentum": 8.764003111494608,
-    "currentPrice": 88.11000061035156,
-    "name": "Crown Castle"
-  },
-  {
-    "symbol": "FE",
-    "momentum": 8.733735302925632,
-    "currentPrice": 44.4900016784668,
-    "name": "FirstEnergy"
-  },
-  {
-    "symbol": "DLTR",
-    "momentum": 8.699764210228114,
-    "currentPrice": 147.5,
-    "name": "Dollar Tree"
-  },
-  {
-    "symbol": "ESS",
-    "momentum": 8.0557624269482,
-    "currentPrice": 270.55999755859375,
-    "name": "Essex Property Trust"
-  },
-  {
-    "symbol": "SHW",
-    "momentum": 8.033947641849482,
-    "currentPrice": 336.5,
-    "name": "Sherwin-Williams"
-  },
-  {
-    "symbol": "ODFL",
-    "momentum": 8.029212907352584,
-    "currentPrice": 167.67999267578125,
-    "name": "Old Dominion"
-  },
-  {
-    "symbol": "EXC",
-    "momentum": 7.996364147773644,
-    "currentPrice": 43.279998779296875,
-    "name": "Exelon"
-  },
-  {
-    "symbol": "TPR",
-    "momentum": 7.994667382842434,
-    "currentPrice": 118.80999755859375,
-    "name": "Tapestry"
-  },
-  {
-    "symbol": "SNA",
-    "momentum": 7.994296773522251,
-    "currentPrice": 339.239990234375,
-    "name": "Snap-on"
-  },
-  {
-    "symbol": "MS",
-    "momentum": 7.872389913013792,
-    "currentPrice": 167.8000030517578,
-    "name": "Morgan Stanley"
-  },
-  {
-    "symbol": "CVS",
-    "momentum": 7.761298317057061,
-    "currentPrice": 78.2699966430664,
-    "name": "CVS Health"
-  },
-  {
-    "symbol": "GD",
-    "momentum": 7.546773945020611,
-    "currentPrice": 359.2799987792969,
-    "name": "General Dynamics"
-  },
-  {
-    "symbol": "C",
-    "momentum": 7.151783471857977,
-    "currentPrice": 108.2699966430664,
-    "name": "Citigroup"
-  },
-  {
-    "symbol": "EIX",
-    "momentum": 6.8726283705891,
-    "currentPrice": 63.33000183105469,
-    "name": "Edison International"
-  },
-  {
-    "symbol": "UDR",
-    "momentum": 6.642383543935523,
-    "currentPrice": 37.20000076293945,
-    "name": "UDR"
+    "symbol": "NSC",
+    "momentum": 11.6486054139988,
+    "currentPrice": 317.45001220703125,
+    "name": "Norfolk Southern"
   },
   {
     "symbol": "KLAC",
-    "momentum": 6.57943286105739,
-    "currentPrice": 151.3000030517578,
+    "momentum": 11.589640029983391,
+    "currentPrice": 152.82000732421875,
     "name": "KLA Corporation"
   },
   {
-    "symbol": "DTE",
-    "momentum": 6.438636515531663,
-    "currentPrice": 133.8699951171875,
-    "name": "DTE Energy"
+    "symbol": "ACGL",
+    "momentum": 11.517673786430558,
+    "currentPrice": 100.19000244140625,
+    "name": "Arch Capital Group"
   },
   {
-    "symbol": "RF",
-    "momentum": 6.405472618851254,
-    "currentPrice": 23.920000076293945,
-    "name": "Regions Financial Corporation"
+    "symbol": "PHM",
+    "momentum": 11.362685567101417,
+    "currentPrice": 113.95999908447266,
+    "name": "PulteGroup"
+  },
+  {
+    "symbol": "UPS",
+    "momentum": 11.304637259222233,
+    "currentPrice": 109.9000015258789,
+    "name": "United Parcel Service"
+  },
+  {
+    "symbol": "HSIC",
+    "momentum": 11.247582093421075,
+    "currentPrice": 85.19000244140625,
+    "name": "Henry Schein"
+  },
+  {
+    "symbol": "CVS",
+    "momentum": 11.200321184594836,
+    "currentPrice": 79.01000213623047,
+    "name": "CVS Health"
+  },
+  {
+    "symbol": "NXPI",
+    "momentum": 11.173396005254915,
+    "currentPrice": 273.5899963378906,
+    "name": "NXP Semiconductors"
+  },
+  {
+    "symbol": "OMC",
+    "momentum": 11.019464468018361,
+    "currentPrice": 86.29000091552734,
+    "name": "Omnicom Group"
+  },
+  {
+    "symbol": "SO",
+    "momentum": 10.941261653892841,
+    "currentPrice": 91.77999877929688,
+    "name": "Southern Company"
+  },
+  {
+    "symbol": "JBHT",
+    "momentum": 10.891372576348786,
+    "currentPrice": 220.74000549316406,
+    "name": "J.B. Hunt"
+  },
+  {
+    "symbol": "APH",
+    "momentum": 10.823076712934672,
+    "currentPrice": 78.62000274658203,
+    "name": "Amphenol"
+  },
+  {
+    "symbol": "SOLV",
+    "momentum": 10.773380696237686,
+    "currentPrice": 88.55999755859375,
+    "name": "Solventum"
+  },
+  {
+    "symbol": "PNC",
+    "momentum": 10.751919890628525,
+    "currentPrice": 199.08999633789062,
+    "name": "PNC Financial Services"
+  },
+  {
+    "symbol": "NI",
+    "momentum": 10.654315798813151,
+    "currentPrice": 42.66999816894531,
+    "name": "NiSource"
+  },
+  {
+    "symbol": "WM",
+    "momentum": 10.603763615439073,
+    "currentPrice": 236.3699951171875,
+    "name": "Waste Management"
+  },
+  {
+    "symbol": "WMT",
+    "momentum": 10.457605377068026,
+    "currentPrice": 121.77999877929688,
+    "name": "Walmart"
+  },
+  {
+    "symbol": "KR",
+    "momentum": 10.346489362573436,
+    "currentPrice": 68.76000213623047,
+    "name": "Kroger"
+  },
+  {
+    "symbol": "BG",
+    "momentum": 10.310408093658378,
+    "currentPrice": 87.02999877929688,
+    "name": "Bunge Global"
+  },
+  {
+    "symbol": "O",
+    "momentum": 10.07592408791499,
+    "currentPrice": 58.13999938964844,
+    "name": "Realty Income"
   },
   {
     "symbol": "CNP",
-    "momentum": 6.307516286531074,
-    "currentPrice": 39.380001068115234,
+    "momentum": 9.983440140551183,
+    "currentPrice": 39.77000045776367,
     "name": "CenterPoint Energy"
   },
   {
-    "symbol": "CCL",
-    "momentum": 6.088568025144474,
-    "currentPrice": 29.34000015258789,
-    "name": "Carnival Corporation"
+    "symbol": "ESS",
+    "momentum": 9.939959364789,
+    "currentPrice": 270.3500061035156,
+    "name": "Essex Property Trust"
   },
   {
-    "symbol": "PPL",
-    "momentum": 6.087454546155219,
-    "currentPrice": 32.79999923706055,
-    "name": "PPL Corporation"
+    "symbol": "CFG",
+    "momentum": 9.939586233441489,
+    "currentPrice": 54.709999084472656,
+    "name": "Citizens Financial Group"
   },
   {
-    "symbol": "TSN",
-    "momentum": 5.883302331282407,
-    "currentPrice": 62.31999969482422,
-    "name": "Tyson Foods"
+    "symbol": "MSFT",
+    "momentum": 9.889751238337102,
+    "currentPrice": 452.1499938964844,
+    "name": "Microsoft"
+  },
+  {
+    "symbol": "CI",
+    "momentum": 9.811624154844836,
+    "currentPrice": 254.72000122070312,
+    "name": "Cigna"
+  },
+  {
+    "symbol": "WRB",
+    "momentum": 9.720833810153797,
+    "currentPrice": 72.41999816894531,
+    "name": "W. R. Berkley Corporation"
+  },
+  {
+    "symbol": "LUV",
+    "momentum": 9.654130176112128,
+    "currentPrice": 42.18000030517578,
+    "name": "Southwest Airlines"
+  },
+  {
+    "symbol": "GEN",
+    "momentum": 9.533492942579402,
+    "currentPrice": 32.0,
+    "name": "Gen Digital"
+  },
+  {
+    "symbol": "PTC",
+    "momentum": 9.485328242103039,
+    "currentPrice": 195.89999389648438,
+    "name": "PTC Inc."
+  },
+  {
+    "symbol": "FE",
+    "momentum": 9.210310143618557,
+    "currentPrice": 44.68000030517578,
+    "name": "FirstEnergy"
+  },
+  {
+    "symbol": "TROW",
+    "momentum": 9.149795722410605,
+    "currentPrice": 94.12999725341797,
+    "name": "T. Rowe Price"
+  },
+  {
+    "symbol": "PAYX",
+    "momentum": 8.905093863313505,
+    "currentPrice": 109.80999755859375,
+    "name": "Paychex"
   },
   {
     "symbol": "FLEX",
-    "momentum": 5.853430183719062,
-    "currentPrice": 87.19999694824219,
+    "momentum": 8.6239120481849,
+    "currentPrice": 88.80999755859375,
     "name": "Flex Ltd."
   },
   {
-    "symbol": "FERG",
-    "momentum": 5.8484505699466185,
-    "currentPrice": 239.00999450683594,
-    "name": "Ferguson Enterprises"
+    "symbol": "ICE",
+    "momentum": 8.574679955175109,
+    "currentPrice": 176.30999755859375,
+    "name": "Intercontinental Exchange"
   },
   {
-    "symbol": "DIS",
-    "momentum": 5.58521717287947,
-    "currentPrice": 126.37000274658203,
-    "name": "Walt Disney Company (The)"
-  },
-  {
-    "symbol": "AMP",
-    "momentum": 5.4548166982660415,
-    "currentPrice": 464.42999267578125,
-    "name": "Ameriprise Financial"
-  },
-  {
-    "symbol": "CLX",
-    "momentum": 5.409524018479588,
-    "currentPrice": 108.75,
-    "name": "Clorox"
-  },
-  {
-    "symbol": "AVY",
-    "momentum": 5.313662734471699,
-    "currentPrice": 172.52000427246094,
-    "name": "Avery Dennison"
-  },
-  {
-    "symbol": "HON",
-    "momentum": 5.27457307849477,
-    "currentPrice": 221.11000061035156,
-    "name": "Honeywell Technologies"
-  },
-  {
-    "symbol": "FIX",
-    "momentum": 5.2017148528068695,
-    "currentPrice": 1209.9300537109375,
-    "name": "Comfort Systems USA"
-  },
-  {
-    "symbol": "L",
-    "momentum": 5.1583922864189935,
-    "currentPrice": 102.52999877929688,
-    "name": "Loews Corporation"
-  },
-  {
-    "symbol": "ATO",
-    "momentum": 5.084809694296653,
-    "currentPrice": 162.72000122070312,
-    "name": "Atmos Energy"
-  },
-  {
-    "symbol": "DHI",
-    "momentum": 5.039937535651682,
-    "currentPrice": 132.35000610351562,
-    "name": "D. R. Horton"
-  },
-  {
-    "symbol": "BKR",
-    "momentum": 5.0158073988227585,
-    "currentPrice": 45.7400016784668,
-    "name": "Baker Hughes"
-  },
-  {
-    "symbol": "GE",
-    "momentum": 4.883383784734812,
-    "currentPrice": 331.8500061035156,
-    "name": "GE Aerospace"
-  },
-  {
-    "symbol": "IVZ",
-    "momentum": 4.591678658281221,
-    "currentPrice": 27.530000686645508,
-    "name": "Invesco"
-  },
-  {
-    "symbol": "NVDA",
-    "momentum": 4.527945894072703,
-    "currentPrice": 137.77000427246094,
-    "name": "Nvidia"
+    "symbol": "DTE",
+    "momentum": 8.491910139472832,
+    "currentPrice": 134.6699981689453,
+    "name": "DTE Energy"
   },
   {
     "symbol": "ETN",
-    "momentum": 4.369536906503005,
-    "currentPrice": 331.67999267578125,
+    "momentum": 8.426237338964961,
+    "currentPrice": 335.3399963378906,
     "name": "Eaton Corporation"
   },
   {
-    "symbol": "RJF",
-    "momentum": 4.330374826130433,
-    "currentPrice": 149.8699951171875,
-    "name": "Raymond James Financial"
+    "symbol": "FIX",
+    "momentum": 8.314198639001377,
+    "currentPrice": 1217.3800048828125,
+    "name": "Comfort Systems USA"
   },
   {
-    "symbol": "RL",
-    "momentum": 4.2618960526939755,
-    "currentPrice": 375.989990234375,
-    "name": "Ralph Lauren Corporation"
+    "symbol": "STZ",
+    "momentum": 8.240618469557047,
+    "currentPrice": 136.5500030517578,
+    "name": "Constellation Brands"
   },
   {
-    "symbol": "MCO",
-    "momentum": 4.23762203756719,
-    "currentPrice": 465.82000732421875,
-    "name": "Moody's Corporation"
+    "symbol": "BKR",
+    "momentum": 8.227744387531253,
+    "currentPrice": 47.20000076293945,
+    "name": "Baker Hughes"
   },
   {
-    "symbol": "DOV",
-    "momentum": 4.076108058823992,
-    "currentPrice": 195.97999572753906,
-    "name": "Dover Corporation"
+    "symbol": "PGR",
+    "momentum": 8.162558152156468,
+    "currentPrice": 226.0800018310547,
+    "name": "Progressive Corporation"
   },
   {
-    "symbol": "SBAC",
-    "momentum": 3.4458819910462077,
-    "currentPrice": 184.0,
-    "name": "SBA Communications"
+    "symbol": "ROP",
+    "momentum": 8.137765090993442,
+    "currentPrice": 455.3900146484375,
+    "name": "Roper Technologies"
   },
   {
-    "symbol": "PH",
-    "momentum": 3.436614261883248,
-    "currentPrice": 928.6900024414062,
-    "name": "Parker Hannifin"
+    "symbol": "SNA",
+    "momentum": 8.108536337374854,
+    "currentPrice": 340.5799865722656,
+    "name": "Snap-on"
   },
   {
-    "symbol": "WTW",
-    "momentum": 3.421519441220886,
-    "currentPrice": 342.20001220703125,
-    "name": "Willis Towers Watson"
+    "symbol": "SHW",
+    "momentum": 8.007927635507727,
+    "currentPrice": 340.7699890136719,
+    "name": "Sherwin-Williams"
+  },
+  {
+    "symbol": "MTB",
+    "momentum": 7.969690504923244,
+    "currentPrice": 188.83999633789062,
+    "name": "M&T Bank"
+  },
+  {
+    "symbol": "ULTA",
+    "momentum": 7.84103908810284,
+    "currentPrice": 635.3699951171875,
+    "name": "Ulta Beauty"
+  },
+  {
+    "symbol": "PRU",
+    "momentum": 7.764935546978564,
+    "currentPrice": 107.6500015258789,
+    "name": "Prudential Financial"
+  },
+  {
+    "symbol": "ES",
+    "momentum": 7.589317187935987,
+    "currentPrice": 69.80999755859375,
+    "name": "Eversource Energy"
+  },
+  {
+    "symbol": "JPM",
+    "momentum": 7.478392422303082,
+    "currentPrice": 304.2300109863281,
+    "name": "JPMorgan Chase"
+  },
+  {
+    "symbol": "EXC",
+    "momentum": 7.387871213197661,
+    "currentPrice": 43.43000030517578,
+    "name": "Exelon"
+  },
+  {
+    "symbol": "CCI",
+    "momentum": 6.938197331009981,
+    "currentPrice": 90.02999877929688,
+    "name": "Crown Castle"
+  },
+  {
+    "symbol": "PPL",
+    "momentum": 6.913313250396455,
+    "currentPrice": 32.83000183105469,
+    "name": "PPL Corporation"
+  },
+  {
+    "symbol": "TPR",
+    "momentum": 6.874906189439043,
+    "currentPrice": 121.12999725341797,
+    "name": "Tapestry"
+  },
+  {
+    "symbol": "CLX",
+    "momentum": 6.845428522359246,
+    "currentPrice": 109.16999816894531,
+    "name": "Clorox"
+  },
+  {
+    "symbol": "HON",
+    "momentum": 6.802458741330019,
+    "currentPrice": 227.5,
+    "name": "Honeywell Technologies"
+  },
+  {
+    "symbol": "UDR",
+    "momentum": 6.792995915282953,
+    "currentPrice": 37.06999969482422,
+    "name": "UDR"
+  },
+  {
+    "symbol": "MDT",
+    "momentum": 6.635069385643972,
+    "currentPrice": 93.20999908447266,
+    "name": "Medtronic"
+  },
+  {
+    "symbol": "YUM",
+    "momentum": 6.338218570401335,
+    "currentPrice": 165.64999389648438,
+    "name": "Yum! Brands"
+  },
+  {
+    "symbol": "GD",
+    "momentum": 6.219600600668236,
+    "currentPrice": 367.4200134277344,
+    "name": "General Dynamics"
   },
   {
     "symbol": "SYY",
-    "momentum": 3.1311131064164965,
-    "currentPrice": 75.83999633789062,
+    "momentum": 6.171933672590779,
+    "currentPrice": 78.66000366210938,
     "name": "Sysco"
   },
   {
+    "symbol": "C",
+    "momentum": 5.791195548451941,
+    "currentPrice": 110.44000244140625,
+    "name": "Citigroup"
+  },
+  {
+    "symbol": "GE",
+    "momentum": 5.783813248753646,
+    "currentPrice": 339.44000244140625,
+    "name": "GE Aerospace"
+  },
+  {
+    "symbol": "DIS",
+    "momentum": 5.757453389155283,
+    "currentPrice": 129.1199951171875,
+    "name": "Walt Disney Company (The)"
+  },
+  {
+    "symbol": "ATO",
+    "momentum": 5.713147578398315,
+    "currentPrice": 162.99000549316406,
+    "name": "Atmos Energy"
+  },
+  {
+    "symbol": "CIEN",
+    "momentum": 5.665539315462385,
+    "currentPrice": 293.30999755859375,
+    "name": "Ciena"
+  },
+  {
+    "symbol": "KHC",
+    "momentum": 5.605528569185779,
+    "currentPrice": 23.489999771118164,
+    "name": "Kraft Heinz"
+  },
+  {
+    "symbol": "JBL",
+    "momentum": 5.582408261381046,
+    "currentPrice": 312.9599914550781,
+    "name": "Jabil"
+  },
+  {
+    "symbol": "PH",
+    "momentum": 5.558336160640078,
+    "currentPrice": 939.6900024414062,
+    "name": "Parker Hannifin"
+  },
+  {
+    "symbol": "RF",
+    "momentum": 5.3792679931573435,
+    "currentPrice": 24.1299991607666,
+    "name": "Regions Financial Corporation"
+  },
+  {
+    "symbol": "GM",
+    "momentum": 5.319017687002601,
+    "currentPrice": 85.0999984741211,
+    "name": "General Motors"
+  },
+  {
+    "symbol": "ALGN",
+    "momentum": 5.269831587250779,
+    "currentPrice": 144.47999572753906,
+    "name": "Align Technology"
+  },
+  {
+    "symbol": "RTX",
+    "momentum": 5.261222434687054,
+    "currentPrice": 201.6999969482422,
+    "name": "RTX Corporation"
+  },
+  {
+    "symbol": "ODFL",
+    "momentum": 5.226816389221435,
+    "currentPrice": 168.94000244140625,
+    "name": "Old Dominion"
+  },
+  {
+    "symbol": "HCA",
+    "momentum": 5.212817921585786,
+    "currentPrice": 490.260009765625,
+    "name": "HCA Healthcare"
+  },
+  {
+    "symbol": "RL",
+    "momentum": 4.972326244982938,
+    "currentPrice": 391.3500061035156,
+    "name": "Ralph Lauren Corporation"
+  },
+  {
+    "symbol": "AVY",
+    "momentum": 4.888948352220073,
+    "currentPrice": 173.47999572753906,
+    "name": "Avery Dennison"
+  },
+  {
+    "symbol": "MS",
+    "momentum": 4.844297094927725,
+    "currentPrice": 168.2100067138672,
+    "name": "Morgan Stanley"
+  },
+  {
+    "symbol": "IR",
+    "momentum": 4.756565498355989,
+    "currentPrice": 83.4800033569336,
+    "name": "Ingersoll Rand"
+  },
+  {
+    "symbol": "INVH",
+    "momentum": 4.7474658932412535,
+    "currentPrice": 27.079999923706055,
+    "name": "Invitation Homes"
+  },
+  {
+    "symbol": "TSN",
+    "momentum": 4.730309788245822,
+    "currentPrice": 62.47999954223633,
+    "name": "Tyson Foods"
+  },
+  {
+    "symbol": "DOV",
+    "momentum": 4.664177096927101,
+    "currentPrice": 198.11000061035156,
+    "name": "Dover Corporation"
+  },
+  {
+    "symbol": "DHI",
+    "momentum": 4.3843806086605985,
+    "currentPrice": 130.60000610351562,
+    "name": "D. R. Horton"
+  },
+  {
+    "symbol": "EIX",
+    "momentum": 4.343266829189345,
+    "currentPrice": 63.70000076293945,
+    "name": "Edison International"
+  },
+  {
+    "symbol": "TT",
+    "momentum": 3.7854587194932816,
+    "currentPrice": 396.29998779296875,
+    "name": "Trane Technologies"
+  },
+  {
+    "symbol": "COHR",
+    "momentum": 3.7561188498963958,
+    "currentPrice": 293.3399963378906,
+    "name": "Coherent Corp."
+  },
+  {
+    "symbol": "FERG",
+    "momentum": 3.6927837447230076,
+    "currentPrice": 239.3300018310547,
+    "name": "Ferguson Enterprises"
+  },
+  {
+    "symbol": "AMP",
+    "momentum": 3.519452724402887,
+    "currentPrice": 470.04998779296875,
+    "name": "Ameriprise Financial"
+  },
+  {
+    "symbol": "NVDA",
+    "momentum": 3.3630229643581386,
+    "currentPrice": 141.22000122070312,
+    "name": "Nvidia"
+  },
+  {
+    "symbol": "CMS",
+    "momentum": 3.1972201410938634,
+    "currentPrice": 68.91999816894531,
+    "name": "CMS Energy"
+  },
+  {
+    "symbol": "DHR",
+    "momentum": 3.1622215224567074,
+    "currentPrice": 233.1699981689453,
+    "name": "Danaher Corporation"
+  },
+  {
+    "symbol": "L",
+    "momentum": 3.1133917213561118,
+    "currentPrice": 103.12999725341797,
+    "name": "Loews Corporation"
+  },
+  {
+    "symbol": "EL",
+    "momentum": 2.9710031399588765,
+    "currentPrice": 107.62999725341797,
+    "name": "Est\u00e9e Lauder Companies (The)"
+  },
+  {
+    "symbol": "DLTR",
+    "momentum": 2.5813541507273348,
+    "currentPrice": 151.13999938964844,
+    "name": "Dollar Tree"
+  },
+  {
+    "symbol": "IVZ",
+    "momentum": 2.577306979158401,
+    "currentPrice": 27.81999969482422,
+    "name": "Invesco"
+  },
+  {
     "symbol": "KEY",
-    "momentum": 3.065614136114791,
-    "currentPrice": 17.799999237060547,
+    "momentum": 2.3292577131123715,
+    "currentPrice": 17.90999984741211,
     "name": "KeyCorp"
   },
   {
     "symbol": "PLD",
-    "momentum": 3.055750213620135,
-    "currentPrice": 129.05999755859375,
+    "momentum": 2.1250707098464003,
+    "currentPrice": 128.86000061035156,
     "name": "Prologis"
   },
   {
-    "symbol": "MCHP",
-    "momentum": 2.9561113291414918,
-    "currentPrice": 63.599998474121094,
-    "name": "Microchip Technology"
+    "symbol": "NWSA",
+    "momentum": 1.9534051843117455,
+    "currentPrice": 25.809999465942383,
+    "name": "News Corp (Class A)"
   },
   {
-    "symbol": "DG",
-    "momentum": 2.90563813156653,
-    "currentPrice": 140.44000244140625,
-    "name": "Dollar General"
+    "symbol": "HD",
+    "momentum": 1.7179526157512468,
+    "currentPrice": 332.20001220703125,
+    "name": "Home Depot (The)"
+  },
+  {
+    "symbol": "SBAC",
+    "momentum": 1.6719241497791562,
+    "currentPrice": 188.1999969482422,
+    "name": "SBA Communications"
   },
   {
     "symbol": "TFC",
-    "momentum": 2.881066028806363,
-    "currentPrice": 41.880001068115234,
+    "momentum": 1.6465718327624828,
+    "currentPrice": 42.099998474121094,
     "name": "Truist Financial"
   },
   {
-    "symbol": "TT",
-    "momentum": 2.5910721621930493,
-    "currentPrice": 389.79998779296875,
-    "name": "Trane Technologies"
-  },
-  {
-    "symbol": "CMS",
-    "momentum": 2.451660087930784,
-    "currentPrice": 68.7300033569336,
-    "name": "CMS Energy"
-  },
-  {
-    "symbol": "STE",
-    "momentum": 1.8898982102978266,
-    "currentPrice": 247.17999267578125,
-    "name": "Steris"
-  },
-  {
-    "symbol": "DHR",
-    "momentum": 1.6318533878670758,
-    "currentPrice": 234.16000366210938,
-    "name": "Danaher Corporation"
+    "symbol": "CDNS",
+    "momentum": 1.5909338247001568,
+    "currentPrice": 324.3299865722656,
+    "name": "Cadence Design Systems"
   },
   {
     "symbol": "HWM",
-    "momentum": 1.616573077314593,
-    "currentPrice": 240.9199981689453,
+    "momentum": 1.3621857617311939,
+    "currentPrice": 240.3800048828125,
     "name": "Howmet Aerospace"
   },
   {
+    "symbol": "RJF",
+    "momentum": 1.2941545597680564,
+    "currentPrice": 151.60000610351562,
+    "name": "Raymond James Financial"
+  },
+  {
+    "symbol": "MCO",
+    "momentum": 1.1858301609787256,
+    "currentPrice": 471.2699890136719,
+    "name": "Moody's Corporation"
+  },
+  {
     "symbol": "GPC",
-    "momentum": 1.5931817058012536,
-    "currentPrice": 115.73999786376953,
+    "momentum": 0.6298495139465327,
+    "currentPrice": 115.19999694824219,
     "name": "Genuine Parts Company"
   },
   {
+    "symbol": "WTW",
+    "momentum": 0.18600647801238315,
+    "currentPrice": 345.1199951171875,
+    "name": "Willis Towers Watson"
+  },
+  {
+    "symbol": "STE",
+    "momentum": 0.05047669842108038,
+    "currentPrice": 248.74000549316406,
+    "name": "Steris"
+  },
+  {
+    "symbol": "PYPL",
+    "momentum": -0.07944911667197596,
+    "currentPrice": 55.369998931884766,
+    "name": "PayPal"
+  },
+  {
+    "symbol": "EME",
+    "momentum": -0.2701521401533777,
+    "currentPrice": 687.219970703125,
+    "name": "Emcor"
+  },
+  {
+    "symbol": "GEHC",
+    "momentum": -0.41545702670851825,
+    "currentPrice": 77.91999816894531,
+    "name": "GE HealthCare"
+  },
+  {
+    "symbol": "DG",
+    "momentum": -0.6994868692567336,
+    "currentPrice": 141.2100067138672,
+    "name": "Dollar General"
+  },
+  {
+    "symbol": "ARE",
+    "momentum": -0.9357833175368881,
+    "currentPrice": 38.41999816894531,
+    "name": "Alexandria Real Estate Equities"
+  },
+  {
+    "symbol": "BXP",
+    "momentum": -0.9649793852128157,
+    "currentPrice": 62.75,
+    "name": "BXP"
+  },
+  {
+    "symbol": "CARR",
+    "momentum": -1.0436283990188466,
+    "currentPrice": 49.189998626708984,
+    "name": "Carrier Global"
+  },
+  {
+    "symbol": "UAL",
+    "momentum": -1.0965874404997238,
+    "currentPrice": 106.81999969482422,
+    "name": "United Airlines Holdings"
+  },
+  {
+    "symbol": "ORLY",
+    "momentum": -1.2197808904962226,
+    "currentPrice": 86.2300033569336,
+    "name": "O'Reilly Automotive"
+  },
+  {
     "symbol": "ERIE",
-    "momentum": 1.1479798878194563,
-    "currentPrice": 252.8699951171875,
+    "momentum": -1.5178841962427156,
+    "currentPrice": 255.0399932861328,
     "name": "Erie Indemnity"
   },
   {
     "symbol": "ACN",
-    "momentum": 1.0501641862820865,
-    "currentPrice": 213.97999572753906,
+    "momentum": -1.5607622479589234,
+    "currentPrice": 222.14999389648438,
     "name": "Accenture"
   },
   {
-    "symbol": "EL",
-    "momentum": 0.7722222098836448,
-    "currentPrice": 105.06999969482422,
-    "name": "Est\u00e9e Lauder Companies (The)"
-  },
-  {
-    "symbol": "HD",
-    "momentum": 0.7175955417039581,
-    "currentPrice": 330.1099853515625,
-    "name": "Home Depot (The)"
-  },
-  {
-    "symbol": "GS",
-    "momentum": 0.6127960714398187,
-    "currentPrice": 814.510009765625,
-    "name": "Goldman Sachs"
-  },
-  {
     "symbol": "COR",
-    "momentum": 0.33078719549750835,
-    "currentPrice": 349.3599853515625,
+    "momentum": -1.578016231879874,
+    "currentPrice": 351.92999267578125,
     "name": "Cencora"
   },
   {
-    "symbol": "HIG",
-    "momentum": 0.004485435533553184,
-    "currentPrice": 123.97000122070312,
-    "name": "Hartford (The)"
-  },
-  {
-    "symbol": "AOS",
-    "momentum": -0.14009401096672536,
-    "currentPrice": 60.52000045776367,
-    "name": "A. O. Smith"
-  },
-  {
-    "symbol": "ORLY",
-    "momentum": -0.3268363098001271,
-    "currentPrice": 87.0999984741211,
-    "name": "O'Reilly Automotive"
-  },
-  {
-    "symbol": "VMC",
-    "momentum": -0.41196483230162606,
-    "currentPrice": 277.3500061035156,
-    "name": "Vulcan Materials Company"
-  },
-  {
-    "symbol": "RMD",
-    "momentum": -0.5285525546473606,
-    "currentPrice": 237.10000610351562,
-    "name": "ResMed"
-  },
-  {
-    "symbol": "HRL",
-    "momentum": -0.603713971715336,
-    "currentPrice": 18.479999542236328,
-    "name": "Hormel Foods"
-  },
-  {
-    "symbol": "SPGI",
-    "momentum": -0.7737071386858773,
-    "currentPrice": 453.9800109863281,
-    "name": "S&P Global"
-  },
-  {
-    "symbol": "JKHY",
-    "momentum": -1.0797299120285133,
-    "currentPrice": 149.49000549316406,
-    "name": "Jack Henry & Associates"
-  },
-  {
-    "symbol": "CDNS",
-    "momentum": -1.1647138548542948,
-    "currentPrice": 322.1600036621094,
-    "name": "Cadence Design Systems"
-  },
-  {
-    "symbol": "ALGN",
-    "momentum": -1.2822146264337724,
-    "currentPrice": 142.10000610351562,
-    "name": "Align Technology"
-  },
-  {
-    "symbol": "BXP",
-    "momentum": -1.3040787504887974,
-    "currentPrice": 62.83000183105469,
-    "name": "BXP"
-  },
-  {
-    "symbol": "CAT",
-    "momentum": -1.3223004378948715,
-    "currentPrice": 569.6400146484375,
-    "name": "Caterpillar Inc."
+    "symbol": "GS",
+    "momentum": -1.677253298840323,
+    "currentPrice": 822.9199829101562,
+    "name": "Goldman Sachs"
   },
   {
     "symbol": "PEP",
-    "momentum": -1.5503642564973457,
-    "currentPrice": 136.47000122070312,
+    "momentum": -1.6991835359557277,
+    "currentPrice": 139.3699951171875,
     "name": "PepsiCo"
   },
   {
-    "symbol": "AON",
-    "momentum": -1.710899219107905,
-    "currentPrice": 316.489990234375,
-    "name": "Aon plc"
-  },
-  {
-    "symbol": "ROK",
-    "momentum": -1.7582776653718866,
-    "currentPrice": 389.7200012207031,
-    "name": "Rockwell Automation"
-  },
-  {
-    "symbol": "UAL",
-    "momentum": -2.0912721685971145,
-    "currentPrice": 105.19999694824219,
-    "name": "United Airlines Holdings"
-  },
-  {
-    "symbol": "ARE",
-    "momentum": -2.1785251391829767,
-    "currentPrice": 38.4900016784668,
-    "name": "Alexandria Real Estate Equities"
-  },
-  {
-    "symbol": "VRSK",
-    "momentum": -2.4782023109094773,
-    "currentPrice": 204.8800048828125,
-    "name": "Verisk Analytics"
-  },
-  {
-    "symbol": "EME",
-    "momentum": -2.6531318007636067,
-    "currentPrice": 681.3499755859375,
-    "name": "Emcor"
-  },
-  {
-    "symbol": "F",
-    "momentum": -2.6707348097121693,
-    "currentPrice": 11.609999656677246,
-    "name": "Ford Motor Company"
-  },
-  {
     "symbol": "HUBB",
-    "momentum": -2.8412789908284712,
-    "currentPrice": 428.010009765625,
+    "momentum": -2.092827160944636,
+    "currentPrice": 435.3999938964844,
     "name": "Hubbell Incorporated"
   },
   {
-    "symbol": "TXT",
-    "momentum": -3.037334758305331,
-    "currentPrice": 77.91000366210938,
-    "name": "Textron"
+    "symbol": "HRL",
+    "momentum": -2.1165581423437088,
+    "currentPrice": 18.309999465942383,
+    "name": "Hormel Foods"
   },
   {
-    "symbol": "COHR",
-    "momentum": -3.3862682714027064,
-    "currentPrice": 287.3699951171875,
-    "name": "Coherent Corp."
+    "symbol": "NWS",
+    "momentum": -2.1341731849833763,
+    "currentPrice": 29.190000534057617,
+    "name": "News Corp (Class B)"
   },
   {
-    "symbol": "AZO",
-    "momentum": -3.433134585809662,
-    "currentPrice": 2962.93994140625,
-    "name": "AutoZone"
+    "symbol": "CAT",
+    "momentum": -2.2282333333297726,
+    "currentPrice": 571.1099853515625,
+    "name": "Caterpillar Inc."
   },
   {
-    "symbol": "HSY",
-    "momentum": -3.601655843781281,
-    "currentPrice": 168.82000732421875,
-    "name": "Hershey Company (The)"
+    "symbol": "HIG",
+    "momentum": -2.3131527387779407,
+    "currentPrice": 124.30999755859375,
+    "name": "Hartford (The)"
   },
   {
-    "symbol": "IDXX",
-    "momentum": -3.7856770244611684,
-    "currentPrice": 706.9000244140625,
-    "name": "Idexx Laboratories"
-  },
-  {
-    "symbol": "SCHW",
-    "momentum": -3.8385199590012027,
-    "currentPrice": 91.95999908447266,
-    "name": "Charles Schwab Corporation"
+    "symbol": "VMC",
+    "momentum": -2.577821811051462,
+    "currentPrice": 276.44000244140625,
+    "name": "Vulcan Materials Company"
   },
   {
     "symbol": "SNPS",
-    "momentum": -3.8897271809946226,
-    "currentPrice": 474.32000732421875,
+    "momentum": -2.861583079996354,
+    "currentPrice": 480.8800048828125,
     "name": "Synopsys"
   },
   {
-    "symbol": "EXPE",
-    "momentum": -4.042367378496919,
-    "currentPrice": 233.66000366210938,
-    "name": "Expedia Group"
+    "symbol": "SPGI",
+    "momentum": -2.871050712246226,
+    "currentPrice": 461.3299865722656,
+    "name": "S&P Global"
   },
   {
-    "symbol": "SYK",
-    "momentum": -4.054720760019294,
-    "currentPrice": 290.8800048828125,
-    "name": "Stryker Corporation"
+    "symbol": "AOS",
+    "momentum": -2.9139700549879284,
+    "currentPrice": 60.86000061035156,
+    "name": "A. O. Smith"
+  },
+  {
+    "symbol": "CCL",
+    "momentum": -2.9290705621460753,
+    "currentPrice": 31.25,
+    "name": "Carnival Corporation"
+  },
+  {
+    "symbol": "RMD",
+    "momentum": -3.149667097218873,
+    "currentPrice": 240.82000732421875,
+    "name": "ResMed"
+  },
+  {
+    "symbol": "IDXX",
+    "momentum": -3.469750106563575,
+    "currentPrice": 710.72998046875,
+    "name": "Idexx Laboratories"
   },
   {
     "symbol": "MOS",
-    "momentum": -4.258032623344557,
-    "currentPrice": 20.6200008392334,
+    "momentum": -3.4849024541178864,
+    "currentPrice": 21.40999984741211,
     "name": "Mosaic Company (The)"
   },
   {
-    "symbol": "PCAR",
-    "momentum": -4.290818547093492,
-    "currentPrice": 103.26000213623047,
-    "name": "Paccar"
+    "symbol": "AON",
+    "momentum": -3.6343572963259234,
+    "currentPrice": 320.010009765625,
+    "name": "Aon plc"
   },
   {
-    "symbol": "AIG",
-    "momentum": -4.291454294329685,
-    "currentPrice": 73.76000213623047,
-    "name": "American International Group"
+    "symbol": "HSY",
+    "momentum": -3.810835319922516,
+    "currentPrice": 168.75999450683594,
+    "name": "Hershey Company (The)"
   },
   {
-    "symbol": "EQT",
-    "momentum": -4.713674541939514,
-    "currentPrice": 45.7400016784668,
-    "name": "EQT Corporation"
+    "symbol": "ROK",
+    "momentum": -4.1367085890320565,
+    "currentPrice": 398.1499938964844,
+    "name": "Rockwell Automation"
   },
   {
-    "symbol": "NOC",
-    "momentum": -4.979562123613857,
-    "currentPrice": 546.7100219726562,
-    "name": "Northrop Grumman"
+    "symbol": "QCOM",
+    "momentum": -4.13908964552233,
+    "currentPrice": 168.85000610351562,
+    "name": "Qualcomm"
   },
   {
-    "symbol": "TYL",
-    "momentum": -5.500421055721081,
-    "currentPrice": 400.010009765625,
-    "name": "Tyler Technologies"
+    "symbol": "CPT",
+    "momentum": -4.404929802004132,
+    "currentPrice": 96.88999938964844,
+    "name": "Camden Property Trust"
   },
   {
-    "symbol": "T",
-    "momentum": -5.766304807589263,
-    "currentPrice": 22.760000228881836,
-    "name": "AT&T"
-  },
-  {
-    "symbol": "WFC",
-    "momentum": -5.776108882297673,
-    "currentPrice": 76.94999694824219,
-    "name": "Wells Fargo"
-  },
-  {
-    "symbol": "TDG",
-    "momentum": -5.827625254067447,
-    "currentPrice": 1251.8900146484375,
-    "name": "TransDigm Group"
-  },
-  {
-    "symbol": "WY",
-    "momentum": -5.90307296225407,
-    "currentPrice": 19.1299991607666,
-    "name": "Weyerhaeuser"
-  },
-  {
-    "symbol": "CMG",
-    "momentum": -5.926121389685153,
-    "currentPrice": 34.59000015258789,
-    "name": "Chipotle Mexican Grill"
+    "symbol": "F",
+    "momentum": -4.4458893876991175,
+    "currentPrice": 11.859999656677246,
+    "name": "Ford Motor Company"
   },
   {
     "symbol": "LOW",
-    "momentum": -6.246855857163138,
-    "currentPrice": 215.63999938964844,
+    "momentum": -4.555489422866573,
+    "currentPrice": 218.1999969482422,
     "name": "Lowe's"
   },
   {
+    "symbol": "JKHY",
+    "momentum": -4.999383050425485,
+    "currentPrice": 152.38999938964844,
+    "name": "Jack Henry & Associates"
+  },
+  {
+    "symbol": "AZO",
+    "momentum": -5.187864001684056,
+    "currentPrice": 2929.199951171875,
+    "name": "AutoZone"
+  },
+  {
+    "symbol": "VRSK",
+    "momentum": -5.417313917539514,
+    "currentPrice": 206.91000366210938,
+    "name": "Verisk Analytics"
+  },
+  {
+    "symbol": "FOX",
+    "momentum": -5.479401416793815,
+    "currentPrice": 61.150001525878906,
+    "name": "Fox Corporation (Class B)"
+  },
+  {
+    "symbol": "VICI",
+    "momentum": -5.753234851254698,
+    "currentPrice": 23.479999542236328,
+    "name": "Vici Properties"
+  },
+  {
+    "symbol": "T",
+    "momentum": -6.161367526063623,
+    "currentPrice": 23.6200008392334,
+    "name": "AT&T"
+  },
+  {
+    "symbol": "TDG",
+    "momentum": -6.251415539756004,
+    "currentPrice": 1268.5,
+    "name": "TransDigm Group"
+  },
+  {
+    "symbol": "FOXA",
+    "momentum": -6.280114863388084,
+    "currentPrice": 68.41999816894531,
+    "name": "Fox Corporation (Class A)"
+  },
+  {
+    "symbol": "SCHW",
+    "momentum": -6.499704279354333,
+    "currentPrice": 92.77999877929688,
+    "name": "Charles Schwab Corporation"
+  },
+  {
+    "symbol": "NOC",
+    "momentum": -6.5166473145071775,
+    "currentPrice": 560.6699829101562,
+    "name": "Northrop Grumman"
+  },
+  {
+    "symbol": "TXT",
+    "momentum": -6.553541765188932,
+    "currentPrice": 78.66000366210938,
+    "name": "Textron"
+  },
+  {
+    "symbol": "IP",
+    "momentum": -6.744017139249099,
+    "currentPrice": 29.149999618530273,
+    "name": "International Paper"
+  },
+  {
+    "symbol": "AKAM",
+    "momentum": -6.87066218218125,
+    "currentPrice": 119.16999816894531,
+    "name": "Akamai Technologies"
+  },
+  {
+    "symbol": "PEG",
+    "momentum": -6.88389276711161,
+    "currentPrice": 73.47000122070312,
+    "name": "Public Service Enterprise Group"
+  },
+  {
     "symbol": "MAA",
-    "momentum": -6.307022207080067,
-    "currentPrice": 117.86000061035156,
+    "momentum": -7.013120554557191,
+    "currentPrice": 117.0,
     "name": "Mid-America Apartment Communities"
   },
   {
     "symbol": "GOOGL",
-    "momentum": -6.394343585917725,
-    "currentPrice": 279.9200134277344,
+    "momentum": -7.105747173615081,
+    "currentPrice": 282.489990234375,
     "name": "Alphabet Inc. (Class A)"
   },
   {
-    "symbol": "SRE",
-    "momentum": -6.428612832470898,
-    "currentPrice": 78.73999786376953,
-    "name": "Sempra"
+    "symbol": "META",
+    "momentum": -7.141973361652579,
+    "currentPrice": 712.4600219726562,
+    "name": "Meta Platforms"
   },
   {
-    "symbol": "BAC",
-    "momentum": -6.822809287061991,
-    "currentPrice": 46.11000061035156,
-    "name": "Bank of America"
+    "symbol": "EQT",
+    "momentum": -7.200061800153039,
+    "currentPrice": 46.93000030517578,
+    "name": "EQT Corporation"
   },
   {
-    "symbol": "ABT",
-    "momentum": -6.950535695404151,
-    "currentPrice": 103.69000244140625,
-    "name": "Abbott Laboratories"
-  },
-  {
-    "symbol": "PEG",
-    "momentum": -7.010950295275109,
-    "currentPrice": 72.7300033569336,
-    "name": "Public Service Enterprise Group"
-  },
-  {
-    "symbol": "BRO",
-    "momentum": -7.322980217451937,
-    "currentPrice": 71.37000274658203,
-    "name": "Brown & Brown"
+    "symbol": "SYK",
+    "momentum": -7.2409043494697904,
+    "currentPrice": 290.3500061035156,
+    "name": "Stryker Corporation"
   },
   {
     "symbol": "CMCSA",
-    "momentum": -7.342398502063354,
-    "currentPrice": 25.540000915527344,
+    "momentum": -7.277870385940015,
+    "currentPrice": 26.6200008392334,
     "name": "Comcast"
   },
   {
-    "symbol": "LHX",
-    "momentum": -7.574830205694207,
-    "currentPrice": 257.9700012207031,
-    "name": "L3Harris"
-  },
-  {
-    "symbol": "TEL",
-    "momentum": -7.6851565175753285,
-    "currentPrice": 209.4499969482422,
-    "name": "TE Connectivity"
-  },
-  {
     "symbol": "FISV",
-    "momentum": -7.735291649313535,
-    "currentPrice": 48.84000015258789,
+    "momentum": -7.44774976664879,
+    "currentPrice": 48.970001220703125,
     "name": "Fiserv"
   },
   {
     "symbol": "SMCI",
-    "momentum": -7.797074736437482,
-    "currentPrice": 25.440000534057617,
+    "momentum": -7.553842286611161,
+    "currentPrice": 26.059999465942383,
     "name": "Supermicro"
   },
   {
-    "symbol": "IP",
-    "momentum": -8.038395137424583,
-    "currentPrice": 29.350000381469727,
-    "name": "International Paper"
+    "symbol": "WFC",
+    "momentum": -7.72183858435825,
+    "currentPrice": 78.4000015258789,
+    "name": "Wells Fargo"
+  },
+  {
+    "symbol": "OTIS",
+    "momentum": -7.779173232693292,
+    "currentPrice": 68.69000244140625,
+    "name": "Otis Worldwide"
+  },
+  {
+    "symbol": "GOOG",
+    "momentum": -7.817111937935732,
+    "currentPrice": 278.6099853515625,
+    "name": "Alphabet Inc. (Class C)"
+  },
+  {
+    "symbol": "PCAR",
+    "momentum": -7.8294322453886,
+    "currentPrice": 103.61000061035156,
+    "name": "Paccar"
+  },
+  {
+    "symbol": "AIG",
+    "momentum": -7.881135551523028,
+    "currentPrice": 74.4800033569336,
+    "name": "American International Group"
+  },
+  {
+    "symbol": "SRE",
+    "momentum": -8.047658815598927,
+    "currentPrice": 78.0,
+    "name": "Sempra"
+  },
+  {
+    "symbol": "TYL",
+    "momentum": -8.154618221360344,
+    "currentPrice": 407.7900085449219,
+    "name": "Tyler Technologies"
+  },
+  {
+    "symbol": "WY",
+    "momentum": -8.26430628362678,
+    "currentPrice": 18.979999542236328,
+    "name": "Weyerhaeuser"
+  },
+  {
+    "symbol": "LHX",
+    "momentum": -8.46877990054756,
+    "currentPrice": 264.010009765625,
+    "name": "L3Harris"
+  },
+  {
+    "symbol": "CMG",
+    "momentum": -8.52815923624976,
+    "currentPrice": 35.72999954223633,
+    "name": "Chipotle Mexican Grill"
+  },
+  {
+    "symbol": "MCHP",
+    "momentum": -8.57640636120554,
+    "currentPrice": 64.51000213623047,
+    "name": "Microchip Technology"
   },
   {
     "symbol": "TPL",
-    "momentum": -8.417389804462058,
-    "currentPrice": 274.5799865722656,
+    "momentum": -8.708575585642212,
+    "currentPrice": 272.9800109863281,
     "name": "Texas Pacific Land Corporation"
   },
   {
-    "symbol": "QCOM",
-    "momentum": -8.605072488078493,
-    "currentPrice": 168.00999450683594,
-    "name": "Qualcomm"
-  },
-  {
-    "symbol": "HBAN",
-    "momentum": -8.64898619242911,
-    "currentPrice": 13.069999694824219,
-    "name": "Huntington Bancshares"
-  },
-  {
-    "symbol": "HII",
-    "momentum": -9.206220796429317,
-    "currentPrice": 297.1700134277344,
-    "name": "Huntington Ingalls Industries"
-  },
-  {
-    "symbol": "CMI",
-    "momentum": -9.473982028263588,
-    "currentPrice": 435.25,
-    "name": "Cummins"
-  },
-  {
-    "symbol": "TKO",
-    "momentum": -9.53994942081212,
-    "currentPrice": 210.5399932861328,
-    "name": "TKO Group Holdings"
-  },
-  {
-    "symbol": "TJX",
-    "momentum": -9.6868665147591,
-    "currentPrice": 138.8000030517578,
-    "name": "TJX Companies"
-  },
-  {
-    "symbol": "ADSK",
-    "momentum": -10.05212790867489,
-    "currentPrice": 218.52999877929688,
-    "name": "Autodesk"
-  },
-  {
-    "symbol": "EFX",
-    "momentum": -10.853222774766342,
-    "currentPrice": 166.3699951171875,
-    "name": "Equifax"
-  },
-  {
-    "symbol": "AVGO",
-    "momentum": -10.968347849232725,
-    "currentPrice": 389.04998779296875,
-    "name": "Broadcom"
-  },
-  {
-    "symbol": "MCD",
-    "momentum": -11.312294237846102,
-    "currentPrice": 279.67999267578125,
-    "name": "McDonald's"
-  },
-  {
-    "symbol": "UHS",
-    "momentum": -11.323693973986225,
-    "currentPrice": 182.50999450683594,
-    "name": "Universal Health Services"
-  },
-  {
-    "symbol": "MGM",
-    "momentum": -11.503942043990918,
-    "currentPrice": 34.099998474121094,
-    "name": "MGM Resorts"
-  },
-  {
-    "symbol": "AKAM",
-    "momentum": -12.035260236162056,
-    "currentPrice": 112.41999816894531,
-    "name": "Akamai Technologies"
-  },
-  {
     "symbol": "ECHO",
-    "momentum": -12.350130247802506,
-    "currentPrice": 99.9000015258789,
+    "momentum": -8.94042978358101,
+    "currentPrice": 102.04000091552734,
     "name": "EchoStar"
   },
   {
-    "symbol": "AXP",
-    "momentum": -12.486905231226064,
-    "currentPrice": 298.1199951171875,
-    "name": "American Express"
+    "symbol": "TEL",
+    "momentum": -9.00907687320954,
+    "currentPrice": 214.39999389648438,
+    "name": "TE Connectivity"
+  },
+  {
+    "symbol": "BRO",
+    "momentum": -9.141455262976537,
+    "currentPrice": 72.68000030517578,
+    "name": "Brown & Brown"
+  },
+  {
+    "symbol": "BAC",
+    "momentum": -9.15054773958007,
+    "currentPrice": 46.560001373291016,
+    "name": "Bank of America"
+  },
+  {
+    "symbol": "TKO",
+    "momentum": -9.433588761777798,
+    "currentPrice": 212.8800048828125,
+    "name": "TKO Group Holdings"
+  },
+  {
+    "symbol": "EXPE",
+    "momentum": -9.860218597826782,
+    "currentPrice": 234.9499969482422,
+    "name": "Expedia Group"
+  },
+  {
+    "symbol": "GDDY",
+    "momentum": -10.09275573344016,
+    "currentPrice": 101.94999694824219,
+    "name": "GoDaddy"
+  },
+  {
+    "symbol": "ABT",
+    "momentum": -10.193479167061408,
+    "currentPrice": 104.93000030517578,
+    "name": "Abbott Laboratories"
+  },
+  {
+    "symbol": "CMI",
+    "momentum": -10.268475381550642,
+    "currentPrice": 433.239990234375,
+    "name": "Cummins"
+  },
+  {
+    "symbol": "MCD",
+    "momentum": -10.733147826080055,
+    "currentPrice": 282.6000061035156,
+    "name": "McDonald's"
+  },
+  {
+    "symbol": "SYF",
+    "momentum": -11.429521846287214,
+    "currentPrice": 62.540000915527344,
+    "name": "Synchrony Financial"
+  },
+  {
+    "symbol": "TJX",
+    "momentum": -11.67114467593738,
+    "currentPrice": 140.00999450683594,
+    "name": "TJX Companies"
+  },
+  {
+    "symbol": "WDAY",
+    "momentum": -11.768746471976536,
+    "currentPrice": 164.00999450683594,
+    "name": "Workday"
+  },
+  {
+    "symbol": "EFX",
+    "momentum": -12.708330998978944,
+    "currentPrice": 167.61000061035156,
+    "name": "Equifax"
+  },
+  {
+    "symbol": "ADSK",
+    "momentum": -12.783253488424362,
+    "currentPrice": 222.75999450683594,
+    "name": "Autodesk"
   },
   {
     "symbol": "DECK",
-    "momentum": -12.739935155839198,
-    "currentPrice": 74.41999816894531,
+    "momentum": -12.8279903283792,
+    "currentPrice": 75.69999694824219,
     "name": "Deckers Brands"
   },
   {
-    "symbol": "BR",
-    "momentum": -12.8385749468781,
-    "currentPrice": 190.97999572753906,
-    "name": "Broadridge Financial Solutions"
-  },
-  {
-    "symbol": "CRM",
-    "momentum": -13.153004476802636,
-    "currentPrice": 159.24000549316406,
-    "name": "Salesforce"
+    "symbol": "AVGO",
+    "momentum": -13.070364195190107,
+    "currentPrice": 391.04998779296875,
+    "name": "Broadcom"
   },
   {
     "symbol": "TTWO",
-    "momentum": -13.496855507770322,
-    "currentPrice": 205.49000549316406,
+    "momentum": -13.148746799447327,
+    "currentPrice": 210.00999450683594,
     "name": "Take-Two Interactive"
   },
   {
-    "symbol": "LEN",
-    "momentum": -13.55777183265199,
-    "currentPrice": 66.08999633789062,
-    "name": "Lennar"
+    "symbol": "HII",
+    "momentum": -13.18624596716352,
+    "currentPrice": 308.5,
+    "name": "Huntington Ingalls Industries"
   },
   {
-    "symbol": "COF",
-    "momentum": -15.064261657290952,
-    "currentPrice": 169.27000427246094,
-    "name": "Capital One"
+    "symbol": "MGM",
+    "momentum": -13.297584948861068,
+    "currentPrice": 33.560001373291016,
+    "name": "MGM Resorts"
   },
   {
-    "symbol": "CBRE",
-    "momentum": -15.07847024365025,
-    "currentPrice": 134.5,
-    "name": "CBRE Group"
+    "symbol": "UBER",
+    "momentum": -13.516582462107948,
+    "currentPrice": 59.83000183105469,
+    "name": "Uber"
+  },
+  {
+    "symbol": "UHS",
+    "momentum": -13.74737320804974,
+    "currentPrice": 187.33999633789062,
+    "name": "Universal Health Services"
+  },
+  {
+    "symbol": "AXP",
+    "momentum": -13.785987907481124,
+    "currentPrice": 302.2200012207031,
+    "name": "American Express"
+  },
+  {
+    "symbol": "BR",
+    "momentum": -14.174544614499297,
+    "currentPrice": 191.50999450683594,
+    "name": "Broadridge Financial Solutions"
   },
   {
     "symbol": "NVR",
-    "momentum": -15.174525083561505,
-    "currentPrice": 5015.56982421875,
+    "momentum": -14.88463639371423,
+    "currentPrice": 4857.2001953125,
     "name": "NVR"
   },
   {
-    "symbol": "PCG",
-    "momentum": -15.277688715283185,
-    "currentPrice": 14.739999771118164,
-    "name": "PG&E Corporation"
+    "symbol": "LEN",
+    "momentum": -15.983901378826188,
+    "currentPrice": 64.0199966430664,
+    "name": "Lennar"
   },
   {
-    "symbol": "MLM",
-    "momentum": -15.50702443310863,
-    "currentPrice": 537.22998046875,
-    "name": "Martin Marietta Materials"
+    "symbol": "CBRE",
+    "momentum": -16.160372200022206,
+    "currentPrice": 134.6699981689453,
+    "name": "CBRE Group"
   },
   {
-    "symbol": "IBM",
-    "momentum": -16.077927320250307,
-    "currentPrice": 270.82000732421875,
-    "name": "IBM"
-  },
-  {
-    "symbol": "ISRG",
-    "momentum": -16.617135596044584,
-    "currentPrice": 410.2200012207031,
-    "name": "Intuitive Surgical"
-  },
-  {
-    "symbol": "BA",
-    "momentum": -17.174822844707997,
-    "currentPrice": 152.1999969482422,
-    "name": "Boeing"
-  },
-  {
-    "symbol": "CPRT",
-    "momentum": -17.185113382681237,
-    "currentPrice": 32.56999969482422,
-    "name": "Copart"
+    "symbol": "COF",
+    "momentum": -16.206072975736234,
+    "currentPrice": 170.9499969482422,
+    "name": "Capital One"
   },
   {
     "symbol": "TMUS",
-    "momentum": -18.522976229373807,
-    "currentPrice": 156.47999572753906,
+    "momentum": -16.32343213107,
+    "currentPrice": 164.9600067138672,
     "name": "T-Mobile US"
   },
   {
-    "symbol": "APO",
-    "momentum": -18.834556362560534,
-    "currentPrice": 113.33999633789062,
-    "name": "Apollo Global Management"
+    "symbol": "ARES",
+    "momentum": -16.3316580735775,
+    "currentPrice": 128.2899932861328,
+    "name": "Ares Management"
+  },
+  {
+    "symbol": "PCG",
+    "momentum": -16.467457361801404,
+    "currentPrice": 14.720000267028809,
+    "name": "PG&E Corporation"
+  },
+  {
+    "symbol": "IBM",
+    "momentum": -16.941030343854234,
+    "currentPrice": 276.5799865722656,
+    "name": "IBM"
+  },
+  {
+    "symbol": "PLTR",
+    "momentum": -17.064845985497758,
+    "currentPrice": 204.25999450683594,
+    "name": "Palantir Technologies"
+  },
+  {
+    "symbol": "MLM",
+    "momentum": -17.914854324225256,
+    "currentPrice": 545.239990234375,
+    "name": "Martin Marietta Materials"
   },
   {
     "symbol": "BX",
-    "momentum": -18.842930509189454,
-    "currentPrice": 111.69000244140625,
+    "momentum": -17.91703612402028,
+    "currentPrice": 113.66999816894531,
     "name": "Blackstone Inc."
   },
   {
-    "symbol": "CTSH",
-    "momentum": -19.12000192403098,
-    "currentPrice": 58.13999938964844,
-    "name": "Cognizant"
+    "symbol": "CPRT",
+    "momentum": -18.22369845789373,
+    "currentPrice": 32.310001373291016,
+    "name": "Copart"
   },
   {
-    "symbol": "DPZ",
-    "momentum": -19.416093790939083,
-    "currentPrice": 361.44000244140625,
-    "name": "Domino's"
+    "symbol": "CVNA",
+    "momentum": -18.29549915367811,
+    "currentPrice": 79.66000366210938,
+    "name": "Carvana"
+  },
+  {
+    "symbol": "BA",
+    "momentum": -19.002245696295216,
+    "currentPrice": 156.33999633789062,
+    "name": "Boeing"
+  },
+  {
+    "symbol": "APO",
+    "momentum": -19.216538802814124,
+    "currentPrice": 114.12000274658203,
+    "name": "Apollo Global Management"
   },
   {
     "symbol": "GIS",
-    "momentum": -19.984686384829846,
-    "currentPrice": 30.799999237060547,
+    "momentum": -20.685505130838163,
+    "currentPrice": 29.93000030517578,
     "name": "General Mills"
   },
   {
-    "symbol": "BKNG",
-    "momentum": -20.52175161571569,
-    "currentPrice": 148.2100067138672,
-    "name": "Booking Holdings"
+    "symbol": "EXE",
+    "momentum": -20.829009504470527,
+    "currentPrice": 83.0,
+    "name": "Expand Energy"
   },
   {
-    "symbol": "IT",
-    "momentum": -20.635492442445564,
-    "currentPrice": 169.22000122070312,
-    "name": "Gartner"
+    "symbol": "ISRG",
+    "momentum": -20.904150267161427,
+    "currentPrice": 417.489990234375,
+    "name": "Intuitive Surgical"
   },
   {
-    "symbol": "CHRW",
-    "momentum": -21.37971772194702,
-    "currentPrice": 145.69000244140625,
-    "name": "C.H. Robinson"
+    "symbol": "RKT",
+    "momentum": -21.069179875072663,
+    "currentPrice": 15.59000015258789,
+    "name": "Rocket Companies"
   },
   {
-    "symbol": "COO",
-    "momentum": -22.9808403751338,
-    "currentPrice": 57.88999938964844,
-    "name": "Cooper Companies (The)"
+    "symbol": "DPZ",
+    "momentum": -21.1754054375936,
+    "currentPrice": 368.2799987792969,
+    "name": "Domino's"
+  },
+  {
+    "symbol": "NCLH",
+    "momentum": -22.22222498169641,
+    "currentPrice": 19.510000228881836,
+    "name": "Norwegian Cruise Line Holdings"
+  },
+  {
+    "symbol": "CTSH",
+    "momentum": -22.85197645079899,
+    "currentPrice": 59.709999084472656,
+    "name": "Cognizant"
   },
   {
     "symbol": "CRH",
-    "momentum": -24.101697833175155,
-    "currentPrice": 85.26000213623047,
+    "momentum": -22.94429791628931,
+    "currentPrice": 85.83000183105469,
     "name": "CRH plc"
   },
   {
+    "symbol": "VST",
+    "momentum": -23.00498012450029,
+    "currentPrice": 139.86000061035156,
+    "name": "Vistra Corp."
+  },
+  {
+    "symbol": "DASH",
+    "momentum": -23.299894058080977,
+    "currentPrice": 171.6699981689453,
+    "name": "DoorDash"
+  },
+  {
+    "symbol": "CHRW",
+    "momentum": -23.865398211024353,
+    "currentPrice": 143.13999938964844,
+    "name": "C.H. Robinson"
+  },
+  {
+    "symbol": "IT",
+    "momentum": -24.190456903868956,
+    "currentPrice": 174.39999389648438,
+    "name": "Gartner"
+  },
+  {
+    "symbol": "COO",
+    "momentum": -24.640482646100832,
+    "currentPrice": 58.029998779296875,
+    "name": "Cooper Companies (The)"
+  },
+  {
+    "symbol": "FSLR",
+    "momentum": -24.661026626465794,
+    "currentPrice": 149.50999450683594,
+    "name": "First Solar"
+  },
+  {
+    "symbol": "BKNG",
+    "momentum": -24.991169017749755,
+    "currentPrice": 153.22000122070312,
+    "name": "Booking Holdings"
+  },
+  {
+    "symbol": "TSLA",
+    "momentum": -25.556942615665868,
+    "currentPrice": 393.3299865722656,
+    "name": "Tesla"
+  },
+  {
+    "symbol": "KKR",
+    "momentum": -25.710534259974843,
+    "currentPrice": 92.23999786376953,
+    "name": "KKR & Co."
+  },
+  {
     "symbol": "MKC",
-    "momentum": -24.236798379768352,
-    "currentPrice": 47.0,
+    "momentum": -26.877298597422612,
+    "currentPrice": 47.18000030517578,
     "name": "McCormick & Company"
   },
   {
     "symbol": "LDOS",
-    "momentum": -24.349367553601194,
-    "currentPrice": 134.74000549316406,
+    "momentum": -27.48954178617357,
+    "currentPrice": 139.02999877929688,
     "name": "Leidos"
   },
   {
-    "symbol": "KKR",
-    "momentum": -25.089164321034435,
-    "currentPrice": 89.44000244140625,
-    "name": "KKR & Co."
-  },
-  {
-    "symbol": "FSLR",
-    "momentum": -25.22251112832502,
-    "currentPrice": 148.2100067138672,
-    "name": "First Solar"
-  },
-  {
-    "symbol": "XYL",
-    "momentum": -25.988461986312977,
-    "currentPrice": 94.69000244140625,
-    "name": "Xylem Inc."
-  },
-  {
-    "symbol": "LII",
-    "momentum": -28.562086752070588,
-    "currentPrice": 343.69000244140625,
-    "name": "Lennox International"
-  },
-  {
     "symbol": "TSCO",
-    "momentum": -28.667196510866745,
-    "currentPrice": 35.70000076293945,
+    "momentum": -27.89231546289589,
+    "currentPrice": 35.459999084472656,
     "name": "Tractor Supply"
   },
   {
-    "symbol": "TSLA",
-    "momentum": -28.897116926324202,
-    "currentPrice": 376.0299987792969,
-    "name": "Tesla"
+    "symbol": "XYL",
+    "momentum": -28.3540239891803,
+    "currentPrice": 94.58000183105469,
+    "name": "Xylem Inc."
+  },
+  {
+    "symbol": "CEG",
+    "momentum": -29.358698349700653,
+    "currentPrice": 273.6700134277344,
+    "name": "Constellation Energy"
+  },
+  {
+    "symbol": "LII",
+    "momentum": -30.369099283164815,
+    "currentPrice": 345.82000732421875,
+    "name": "Lennox International"
   },
   {
     "symbol": "ALB",
-    "momentum": -29.386030392333513,
-    "currentPrice": 82.16000366210938,
+    "momentum": -31.391627580570187,
+    "currentPrice": 81.27999877929688,
     "name": "Albemarle Corporation"
   },
   {
-    "symbol": "NFLX",
-    "momentum": -30.25532174617686,
-    "currentPrice": 60.47999954223633,
-    "name": "Netflix"
+    "symbol": "NKE",
+    "momentum": -32.533632902554174,
+    "currentPrice": 31.75,
+    "name": "Nike"
   },
   {
     "symbol": "ADBE",
-    "momentum": -30.738314231650214,
-    "currentPrice": 202.4499969482422,
+    "momentum": -32.75445037312985,
+    "currentPrice": 205.08999633789062,
     "name": "Adobe Inc."
   },
   {
-    "symbol": "PNR",
-    "momentum": -31.518893518084468,
-    "currentPrice": 65.38999938964844,
-    "name": "Pentair"
-  },
-  {
-    "symbol": "AXON",
-    "momentum": -32.083514830779365,
-    "currentPrice": 414.6099853515625,
-    "name": "Axon Enterprise"
+    "symbol": "NFLX",
+    "momentum": -32.82127316724387,
+    "currentPrice": 61.529998779296875,
+    "name": "Netflix"
   },
   {
     "symbol": "TRMB",
-    "momentum": -32.87448763429013,
+    "momentum": -33.09841438197516,
     "currentPrice": 56.38999938964844,
     "name": "Trimble Inc."
   },
   {
-    "symbol": "ROL",
-    "momentum": -34.87245090263384,
-    "currentPrice": 36.52000045776367,
-    "name": "Rollins"
+    "symbol": "HOOD",
+    "momentum": -33.32508885085473,
+    "currentPrice": 73.13999938964844,
+    "name": "Robinhood Markets"
   },
   {
-    "symbol": "ORCL",
-    "momentum": -35.17701695573267,
-    "currentPrice": 120.01000213623047,
-    "name": "Oracle Corporation"
+    "symbol": "PNR",
+    "momentum": -33.44094997447555,
+    "currentPrice": 64.69000244140625,
+    "name": "Pentair"
   },
   {
-    "symbol": "SKYD",
-    "momentum": -36.43745437846945,
-    "currentPrice": 8.449999809265137,
-    "name": "Skydance"
+    "symbol": "ZTS",
+    "momentum": -33.58129074857199,
+    "currentPrice": 80.33000183105469,
+    "name": "Zoetis"
   },
   {
     "symbol": "WYNN",
-    "momentum": -36.84535862392831,
-    "currentPrice": 82.1500015258789,
+    "momentum": -34.56736923326053,
+    "currentPrice": 81.7699966430664,
     "name": "Wynn Resorts"
   },
   {
+    "symbol": "ROL",
+    "momentum": -36.09543953390572,
+    "currentPrice": 37.209999084472656,
+    "name": "Rollins"
+  },
+  {
     "symbol": "LVS",
-    "momentum": -37.30934955130345,
-    "currentPrice": 35.470001220703125,
+    "momentum": -37.59111783012054,
+    "currentPrice": 35.279998779296875,
     "name": "Las Vegas Sands"
   },
   {
-    "symbol": "NKE",
-    "momentum": -38.130221505171704,
-    "currentPrice": 34.0099983215332,
-    "name": "Nike"
+    "symbol": "ORCL",
+    "momentum": -38.71262043752641,
+    "currentPrice": 120.45999908447266,
+    "name": "Oracle Corporation"
   },
   {
     "symbol": "CHTR",
-    "momentum": -39.05084716205736,
-    "currentPrice": 173.13999938964844,
+    "momentum": -42.404878197646724,
+    "currentPrice": 183.91000366210938,
     "name": "Charter Communications"
   },
   {
+    "symbol": "NRG",
+    "momentum": -42.64069806933149,
+    "currentPrice": 107.1500015258789,
+    "name": "NRG Energy"
+  },
+  {
+    "symbol": "COIN",
+    "momentum": -45.02284709886291,
+    "currentPrice": 93.66999816894531,
+    "name": "Coinbase"
+  },
+  {
+    "symbol": "APP",
+    "momentum": -45.767081543619106,
+    "currentPrice": 491.7099914550781,
+    "name": "AppLovin"
+  },
+  {
+    "symbol": "LULU",
+    "momentum": -47.104319632477726,
+    "currentPrice": 90.66000366210938,
+    "name": "Lululemon Athletica"
+  },
+  {
+    "symbol": "AXON",
+    "momentum": -47.324134370609116,
+    "currentPrice": 440.80999755859375,
+    "name": "Axon Enterprise"
+  },
+  {
     "symbol": "INTU",
-    "momentum": -46.202255032672674,
-    "currentPrice": 274.0199890136719,
+    "momentum": -48.411400185677564,
+    "currentPrice": 277.760009765625,
     "name": "Intuit"
   },
   {
     "symbol": "PODD",
-    "momentum": -46.69489466184132,
-    "currentPrice": 143.25,
+    "momentum": -49.4130250062485,
+    "currentPrice": 137.75999450683594,
     "name": "Insulet Corporation"
   },
   {
-    "symbol": "NRG",
-    "momentum": -47.14123014588787,
-    "currentPrice": 106.11000061035156,
-    "name": "NRG Energy"
-  },
-  {
     "symbol": "APTV",
-    "momentum": -47.35146229904868,
-    "currentPrice": 36.20000076293945,
+    "momentum": -49.62319815366511,
+    "currentPrice": 36.25,
     "name": "Aptiv"
   },
   {
-    "symbol": "LULU",
-    "momentum": -48.04053910746547,
-    "currentPrice": 92.37000274658203,
-    "name": "Lululemon Athletica"
-  },
-  {
     "symbol": "CSGP",
-    "momentum": -50.60110882576816,
-    "currentPrice": 30.420000076293945,
+    "momentum": -53.16572487373137,
+    "currentPrice": 30.459999084472656,
     "name": "CoStar Group"
   },
   {
-    "symbol": "BSX",
-    "momentum": -53.55322119846031,
-    "currentPrice": 45.34000015258789,
-    "name": "Boston Scientific"
-  },
-  {
     "symbol": "FIS",
-    "momentum": -53.9793633094224,
-    "currentPrice": 23.979999542236328,
+    "momentum": -55.11500714829815,
+    "currentPrice": 24.190000534057617,
     "name": "Fidelity National Information Services"
   },
   {
+    "symbol": "BSX",
+    "momentum": -55.28710414486545,
+    "currentPrice": 45.0099983215332,
+    "name": "Boston Scientific"
+  },
+  {
+    "symbol": "RDDT",
+    "momentum": -59.2178063045319,
+    "currentPrice": 107.83999633789062,
+    "name": "Reddit"
+  },
+  {
     "symbol": "FICO",
-    "momentum": -59.838992018487716,
-    "currentPrice": 633.1300048828125,
+    "momentum": -59.70385053164673,
+    "currentPrice": 633.1599731445312,
     "name": "Fair Isaac"
   }
 ]
